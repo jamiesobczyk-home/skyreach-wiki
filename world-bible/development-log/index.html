@@ -1,0 +1,4744 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="GM wiki for a Daggerheart campaign in the Skyreach Isles">
+      
+      
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../food/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.49">
+    
+    
+      
+        <title>Development log - The Sunless Sky</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.6f8fc17f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#development-log" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="The Sunless Sky" class="md-header__button md-logo" aria-label="The Sunless Sky" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The Sunless Sky
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Development log
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="brown" data-md-color-accent="amber"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="The Sunless Sky" class="md-nav__button md-logo" aria-label="The Sunless Sky" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    The Sunless Sky
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../world-primer/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Skyreach Isles: World Primer
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    World bible
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            World bible
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Development log
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Development log
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#pass-1-livelihoods" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 1: livelihoods
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-2-shared-history-and-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 2: shared history and status
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-3-factions-and-named-people" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 3: factions and named people
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-4-when-the-sun-stops-gm-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 4: when the sun stops (GM only)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-5-consistency-and-back-into-the-rest-of-the-wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 5: consistency and back into the rest of the wiki
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-6-the-founding-and-the-jailers-price-gm-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 6: the founding and the jailer's price (GM only)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-7-major-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 7: major events
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-8-wildlife" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 8: wildlife
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-1-prep" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 1 prep
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-review-travel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Map review: travel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-1-reveals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 1 reveals
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vhaeryss-piece" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vhaerys's piece
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#beyond-the-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Beyond the chain
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#falling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Falling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-down-to-the-vault" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting down to the vault
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-zero-and-session-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: Session Zero and session 1
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 2
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 3
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 4
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 5
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 6
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 7
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 8
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 9
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 10
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 11
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 12
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-2-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 2 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-3-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 3 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-4-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 4 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-5-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 5 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-6-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 6 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-7-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 7 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-8-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 8 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-9-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 9 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-10-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 10 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-11-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 11 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-12-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 12 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-sunlight-beats-the-fog" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why sunlight beats the fog
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#who-closed-the-far-grey" class="md-nav__link">
+    <span class="md-ellipsis">
+      Who closed the Far Grey
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-the-demons-really-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      What the demons really are
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-thousand-years-of-stolen-ones" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A thousand years of stolen ones"
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-review-after-the-run-sheets" class="md-nav__link">
+    <span class="md-ellipsis">
+      Map review after the run sheets
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-knot" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Knot
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prologues" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prologues
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-chapters" class="md-nav__link">
+    <span class="md-ellipsis">
+      Module chapters
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#npcs-for-every-island" class="md-nav__link">
+    <span class="md-ellipsis">
+      NPCs for every island
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pats-galapa-hermit" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pat's galapa hermit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#encounter-battle-maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      Encounter battle maps
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gm-answers-to-the-open-questions-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      GM answers to the open questions (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisions-from-the-module-review-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decisions from the module review (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-pass-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Module pass (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#players-primer-handout-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Players' primer handout (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriad-found-dormant-and-marks-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad found dormant, and Mark's sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leo-hylands-prologue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leo Hyland's prologue
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-gods-voice-through-leos-hands" class="md-nav__link">
+    <span class="md-ellipsis">
+      The god's voice, through Leo's hands
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catching-up-with-leo-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catching up with Leo (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#every-prologue-ends-with-the-fall-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Every prologue ends with the fall (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#full-review-after-the-prologue-change-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Full review after the prologue change (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-zero-teaches-the-rules-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session Zero teaches the rules (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriads-prologue-the-first-day-with-blanks-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad's prologue: the first day, with blanks (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#campaign-simulation-fixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Campaign simulation fixes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#players-handout-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      Players' handout update
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriads-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad's sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-common-spellcasters-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      How common spellcasters are
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#campaign-review-2026-12-24" class="md-nav__link">
+    <span class="md-ellipsis">
+      Campaign review, 2026-12-24
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../food/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Food
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../open-questions/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Open questions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../overview/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Overview
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../people/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    People
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples-and-ancestries/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Peoples and ancestries
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../storm-birds/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Storm-birds
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../travel/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Travel
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../water/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Water
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wildlife/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Wildlife
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_13" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../factions/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Factions
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_13" id="__nav_4_13_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_13">
+            <span class="md-nav__icon md-icon"></span>
+            Factions
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/archivists/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Archivists
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/church-of-the-heart/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Church of the Heart
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/miners-compact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Lanternfall Miners' Compact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/red-gull-crews/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Red Gull crews
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/ruin-runners/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Ruin-runners
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../factions/wardens-of-highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Wardens of Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_14" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../islands/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Islands
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_14" id="__nav_4_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_14">
+            <span class="md-nav__icon md-icon"></span>
+            Islands
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/outer-isles/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The outer isles
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/shrine-isle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Shrine Isle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/the-knot/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Knot
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/thornreach/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Thornreach
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../islands/underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_15" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../npcs/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Npcs
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_15" id="__nav_4_15_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_15">
+            <span class="md-nav__icon md-icon"></span>
+            Npcs
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/outer-isles/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the outer isles
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/shrine-isle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Shrine Isle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/the-knot/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Knot
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/thornreach/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Thornreach
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_16" id="__nav_4_16_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Peoples
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_16">
+            <span class="md-nav__icon md-icon"></span>
+            Peoples
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples/clanks/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Clanks
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples/elves/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Elves
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples/faeries/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Faeries
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples/halflings/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Halflings
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../peoples/infernis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Infernis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_17" id="__nav_4_17_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Wildlife
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_17">
+            <span class="md-nav__icon md-icon"></span>
+            Wildlife
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wildlife/cloud-sea/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The cloud sea
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wildlife/farms-and-towns/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Farms and towns
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wildlife/thornreach-jungle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Thornreach jungle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wildlife/tunnels-and-underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The tunnels and the Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Sessions
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Sessions
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-00-session-zero/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session Zero: agenda
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-01-the-long-night/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 1: The Long Night
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-02-the-lark/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 2: The Lark
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-03-lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 3: Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-04-the-underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 4: The Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-05-highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 5: Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-06-the-glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 6: The Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-07-the-race-for-stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 7: The Race for Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-08-vhaerys/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 8: Vhaerys
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-09-the-warden-s-hall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 9: The Warden's Hall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-10-the-dive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 10: The Dive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-11-the-vault/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 11: The Vault
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/session-12-the-choice/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 12: The Choice
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_14" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../sessions/prologues/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Prologues
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5_14" id="__nav_5_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_14">
+            <span class="md-nav__icon md-icon"></span>
+            Prologues
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/prologues/mark/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Mark's prologues
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/prologues/pat/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Pat's prologue: the falcon chooses
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/prologues/scott/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Scott's prologue: the lamp
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sessions/prologues/tim/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Tim's prologues
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../maps/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Maps
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            Maps
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../maps/encounters/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Encounters
+  </span>
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            Encounters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../module/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Module
+  </span>
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Module
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../playtest-log/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Playtest log
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../module-review-2026-12-20/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — module reconciliation notes
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign-review-2026-12-24/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky: campaign review, 2026-12-24
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign-simulation-issues-2026-12-21/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — campaign simulation issues and proposed fixes
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../campaign-simulation-log-2026-12-21/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — simulated campaign playthrough
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../module-review-followup-2026-12-20/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — follow-up module review
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#pass-1-livelihoods" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 1: livelihoods
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-2-shared-history-and-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 2: shared history and status
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-3-factions-and-named-people" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 3: factions and named people
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-4-when-the-sun-stops-gm-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 4: when the sun stops (GM only)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-5-consistency-and-back-into-the-rest-of-the-wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 5: consistency and back into the rest of the wiki
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-6-the-founding-and-the-jailers-price-gm-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 6: the founding and the jailer's price (GM only)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-7-major-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 7: major events
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pass-8-wildlife" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pass 8: wildlife
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-1-prep" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 1 prep
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-review-travel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Map review: travel
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-1-reveals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 1 reveals
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vhaeryss-piece" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vhaerys's piece
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#beyond-the-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Beyond the chain
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#falling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Falling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-down-to-the-vault" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting down to the vault
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-zero-and-session-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: Session Zero and session 1
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 2
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 3
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 4
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 5
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 6
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 7
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 8
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 9
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 10
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 11
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#playtest-session-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      Playtest: session 12
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-2-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 2 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-3-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 3 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-4-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 4 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-5-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 5 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-6-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 6 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-7-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 7 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-8-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 8 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-9-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 9 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-10-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 10 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-11-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 11 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-12-run-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session 12 run sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-sunlight-beats-the-fog" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why sunlight beats the fog
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#who-closed-the-far-grey" class="md-nav__link">
+    <span class="md-ellipsis">
+      Who closed the Far Grey
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-the-demons-really-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      What the demons really are
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-thousand-years-of-stolen-ones" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A thousand years of stolen ones"
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-review-after-the-run-sheets" class="md-nav__link">
+    <span class="md-ellipsis">
+      Map review after the run sheets
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-knot" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Knot
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prologues" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prologues
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-chapters" class="md-nav__link">
+    <span class="md-ellipsis">
+      Module chapters
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#npcs-for-every-island" class="md-nav__link">
+    <span class="md-ellipsis">
+      NPCs for every island
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pats-galapa-hermit" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pat's galapa hermit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#encounter-battle-maps" class="md-nav__link">
+    <span class="md-ellipsis">
+      Encounter battle maps
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gm-answers-to-the-open-questions-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      GM answers to the open questions (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisions-from-the-module-review-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decisions from the module review (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-pass-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Module pass (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#players-primer-handout-2026-12-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Players' primer handout (2026-12-20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriad-found-dormant-and-marks-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad found dormant, and Mark's sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leo-hylands-prologue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leo Hyland's prologue
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-gods-voice-through-leos-hands" class="md-nav__link">
+    <span class="md-ellipsis">
+      The god's voice, through Leo's hands
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catching-up-with-leo-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Catching up with Leo (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#every-prologue-ends-with-the-fall-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Every prologue ends with the fall (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#full-review-after-the-prologue-change-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Full review after the prologue change (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#session-zero-teaches-the-rules-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Session Zero teaches the rules (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriads-prologue-the-first-day-with-blanks-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad's prologue: the first day, with blanks (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#campaign-simulation-fixes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Campaign simulation fixes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#players-handout-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      Players' handout update
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#myriads-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Myriad's sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-common-spellcasters-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      How common spellcasters are
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#campaign-review-2026-12-24" class="md-nav__link">
+    <span class="md-ellipsis">
+      Campaign review, 2026-12-24
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="development-log">Development log<a class="headerlink" href="#development-log" title="Permanent link">&para;</a></h1>
+<p><a href="../">World Bible</a> › Development log</p>
+<p>How the topic pages were developed. Each pass reread every topic and
+added details that follow from what the other topics had gained.</p>
+<h2 id="pass-1-livelihoods">Pass 1: livelihoods<a class="headerlink" href="#pass-1-livelihoods" title="Permanent link">&para;</a></h2>
+<p>Read each topic for what each people can and can't do, and gave them work
+that follows from food and water.</p>
+<ul>
+<li>Clanks don't eat or breathe, so they take the foul-air mushroom galleries;
+  they built Highspire's water pumps; they rust, so they avoid Stormcrown.</li>
+<li>Faeries became driftfin shoal-spotters; wet wings ground them in rain and fog.</li>
+<li>Storm-birds also hunt driftfin and fly in any weather, so they compete with
+  faerie spotters.</li>
+<li>Halflings run Salt's curing houses, tend mist-combs and build cloud-skiffs.</li>
+<li>Infernis, heat-tolerant, work the smokehouses, kilns and smelters.</li>
+<li>Elven families own Highspire's orchards and glasshouses.</li>
+</ul>
+<h2 id="pass-2-shared-history-and-status">Pass 2: shared history and status<a class="headerlink" href="#pass-2-shared-history-and-status" title="Permanent link">&para;</a></h2>
+<p>Gave the topics one shared past event that explains present-day relations:
+<strong>the Hungry Year</strong>, a famine about 150 years ago caused by a fog season that
+lasted most of a year.</p>
+<ul>
+<li>Food: the Heart's Store was founded after it; the Wardens' tolls began as a
+  famine levy and never ended; Salt's dried fish kept the outer isles alive.</li>
+<li>Halflings: that made the curing-house families the <strong>Salt Houses</strong>, who
+  now set driftfin prices and smuggle around the tolls.</li>
+<li>Clanks didn't starve and kept the mines and pumps going ("iron doesn't
+  starve"), so the Compact made them full members. Highspire still treats
+  them as property.</li>
+<li>Infernis were blamed for the fog and driven into the Underside; the
+  church's two traditions now treat them differently.</li>
+<li>Elves were adults then and remember who went into the fog (GM: the
+  Wardens chose).</li>
+<li>Storm-birds were the only messengers through the fog, which raised the
+  clans' standing; water contracts with Highspire date from then.</li>
+<li>Faeries: too short-lived to remember it; Warden-licensed couriers who sell
+  what they see.</li>
+</ul>
+<h2 id="pass-3-factions-and-named-people">Pass 3: factions and named people<a class="headerlink" href="#pass-3-factions-and-named-people" title="Permanent link">&para;</a></h2>
+<p>Tied every topic to the factions and people who act on it.</p>
+<ul>
+<li>Food: Hierophant Marr controls the Heart's Store (Keepers vs Listeners over
+  when to open it); Mother Hesk buys from a Salt House and pays over market.</li>
+<li>Water: the clans sell cheaper to the Compact than to Highspire, partly for
+  glowstone.</li>
+<li>Clanks: Dagny Holt is their champion; Oren Tamsk studies them against the
+  Archive's unwoken Maker constructs (GM: he'd want Myriad, and Highspire
+  law would call her salvage).</li>
+<li>Faeries: the Red Gulls hire faerie spotters, so western merchants distrust
+  strange faeries.</li>
+<li>Infernis: many Red Gull sailors are infernis; Marr keeps the church from
+  preaching against them but doesn't stop individual Keepers.</li>
+<li>Elves: several Warden families are elven and defer to Vey's human family
+  in public; many senior Archivists are elves.</li>
+<li>Halflings: the Salt Houses have a deal with the Red Gulls.</li>
+<li>Storm-birds: the Watch has wanted them for a century; the Gulls fly the
+  black-market chicks.</li>
+<li>Added character hooks for every people and for storm-birds.</li>
+</ul>
+<h2 id="pass-4-when-the-sun-stops-gm-only">Pass 4: when the sun stops (GM only)<a class="headerlink" href="#pass-4-when-the-sun-stops-gm-only" title="Permanent link">&para;</a></h2>
+<p>Ran the campaign's opening through everything the topics had gained.</p>
+<ul>
+<li>Food: there are two famine stores (Heart's Store and the Salt Houses'
+  dried fish), and Highspire will try to buy both; grounded faerie spotters
+  make the catch collapse; clank labor becomes essential again.</li>
+<li>Water: Stormcrown's storm keeps going, so storm-water is the only steady
+  supply and the clans' leverage peaks; Highspire's pumps freeze and it needs
+  the clanks its law calls property.</li>
+<li>Clanks: every clank stops for a heartbeat when the heart breaks (Maker
+  metal is tied to it); optional slow decline that each heart piece steadies.</li>
+<li>Faeries: cold grounds them, the courier network collapses, and only
+  storm-birds still carry word.</li>
+<li>Infernis: blamed for the demons as they were for the Hungry Year's fog.</li>
+<li>Elves: elders recognize the fog; one could confirm the twist after
+  session 6.</li>
+<li>Halflings: Salt becomes a refuge.</li>
+<li>Storm-birds: they scream at fog (public lore), because they sense what's in
+  it (GM); in the dark, lightning-lit Stormcrown and its birds gain power.</li>
+</ul>
+<h2 id="pass-5-consistency-and-back-into-the-rest-of-the-wiki">Pass 5: consistency and back into the rest of the wiki<a class="headerlink" href="#pass-5-consistency-and-back-into-the-rest-of-the-wiki" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Fixed a contradiction.</strong> Pass 4 had storm-birds refuse to fly into fog,
+  but passes 1–2 had them flying through it. Now they fly over fog, never
+  into it, which still makes them the Hungry Year's messengers.</li>
+<li>Linked topics to each other: the Salt Houses employ infernis in the kilns;
+  elven Warden houses are the main buyers of black-market storm-birds;
+  clanks suit Lanternfall's dry tunnels.</li>
+<li>Pushed the topic details back into the island and faction pages, and added
+  a History timeline to the <a href="../overview/">overview</a>.</li>
+</ul>
+<h2 id="pass-6-the-founding-and-the-jailers-price-gm-only">Pass 6: the founding and the jailer's price (GM only)<a class="headerlink" href="#pass-6-the-founding-and-the-jailers-price-gm-only" title="Permanent link">&para;</a></h2>
+<p>Recorded answers that had been given in conversation but never written down.</p>
+<ul>
+<li>The islands were built, the god "died" and the vault was sealed in one
+  event about 1,000 years ago. See <a href="../overview/#history">overview</a>.</li>
+<li>The prison needs about 120 people a year from the fog. See
+  <a href="../overview/#the-fog">overview</a>.</li>
+</ul>
+<h2 id="pass-7-major-events">Pass 7: major events<a class="headerlink" href="#pass-7-major-events" title="Permanent link">&para;</a></h2>
+<p>Filled the 800 empty years with events that explain where the factions came
+from. See <a href="../overview/#history">overview</a>.</p>
+<ul>
+<li><strong>Bridge Oath</strong> (~900 years ago): the Wardens' founding. GM: a second oath
+  to choose the fog's victims.</li>
+<li><strong>Glass Archive settled</strong> (~600): GM: the first Archivists learned the
+  truth, and the Wardens buried it.</li>
+<li><strong>Lantern War</strong> (~400): the Miners' Compact is born.</li>
+<li><strong>Lowtiers Rising</strong> (~140): the Red Gulls' origin. GM: their deal with
+  Highspire betrays it.</li>
+<li><strong>Stormcrown Refusal</strong> (~100): GM: Vhaerys sank the Watch's ships.</li>
+<li><strong>The Listening</strong> (~60): the Listeners split off. GM: the Heart really spoke.</li>
+<li><strong>Vey becomes High Warden</strong> (~10).</li>
+<li>Festivals: Heartsday, Empty Bowl Night, Bridge Day.</li>
+</ul>
+<h2 id="pass-8-wildlife">Pass 8: wildlife<a class="headerlink" href="#pass-8-wildlife" title="Permanent link">&para;</a></h2>
+<p>Built a <a href="../wildlife/">wildlife</a> section and ran it back through food,
+islands, factions and the campaign.</p>
+<ul>
+<li><strong>A food chain for each layer</strong>: cloud sea, Stormcrown, the Thornreach
+  jungle, the tunnels, the Underside, and farms and towns. Everything in the
+  sky rests on <strong>glimmer</strong>, cloud plankton that lives on sunlight.</li>
+<li><strong>Apex predators</strong>: cloud-sharks, thunderwings, bough-tigers, stonejaws and
+  hanging widows. GM: the real apex is the jailer.</li>
+<li><strong>Livestock</strong>: sky-goats are the isles' cattle; there are no horses and
+  almost no cattle, because floating islands lack grass. Beef is Highspire
+  wealth, like green gardens.</li>
+<li><strong>Food</strong>: what each island eats and won't eat, added to <a href="../food/">Food</a>.</li>
+<li><strong>Island-only species</strong>, including one for most named outer isles.</li>
+<li><strong>Protected and sacred animals</strong>: the church's drift-whale decree dates
+  from the Hungry Year, when starving fishers killed whales; Warden law
+  protects the elven hives; clan law the storm-birds; custom the
+  bough-tigers, widows and falls-frogs.</li>
+<li><strong>Omens</strong>, with one that's secretly true: hush-owls gather where the fog
+  will take someone, and never visit Highspire.</li>
+<li><strong>When the sun stops (GM)</strong>: the cloud-sea chain starves from the bottom,
+  cloud-sharks come up hungry, drift-whales gather round the Shrine Isle,
+  sun-larks fall silent, and Thornreach's demon-ridden beasts are its
+  bough-tigers.</li>
+<li>Storm-birds gained two kinds (storm-kites and thunderwings), and every
+  island page gained a Wildlife section.</li>
+</ul>
+<h2 id="session-1-prep">Session 1 prep<a class="headerlink" href="#session-1-prep" title="Permanent link">&para;</a></h2>
+<p>Settled while outlining <a href="../../sessions/session-01-the-long-night/">session 1</a>.</p>
+<ul>
+<li><strong>The heart breaks on the night before Heartsday</strong>, so the sun fails to
+  rise in front of the year's biggest crowd. See
+  <a href="../islands/shrine-isle/">the Shrine Isle</a>.</li>
+<li><strong>The Maker library under the shrine is holy ground</strong>, and the rule binds
+  demons: their whispers there are true. See
+  <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>Demons wear the faces of the fog-taken</strong>, because they meet the lost
+  inside the prison. See <a href="../overview/#the-fog">overview</a>.</li>
+<li><strong>The core islands sit ½–1 mile apart.</strong> Only the outer ring is days
+  away. The map is spread out for legibility. See
+  <a href="../../maps/"><code>../maps/README.md</code></a>.</li>
+<li><strong>Clanks freeze for a heartbeat</strong> when the heart breaks, and that's all
+  for now. See <a href="../peoples/clanks/">clanks</a>.</li>
+<li><strong>The heartbreak wakes Myriad.</strong></li>
+<li><strong>Ilvane and Scott's archmage were Maker colleagues</strong> who built the
+  prison. She sealed herself in; he tried the willing-heart path and failed.
+  See <a href="../overview/#the-makers">overview</a>.</li>
+<li><strong>Hierophant Marr hears the Heart</strong> and hides it. See
+  <a href="../people/#hierophant-ysolde-marr">people</a>.</li>
+<li><strong>Piece 1's Heart-gift is fixed:</strong> A spark of sunrise.</li>
+</ul>
+<h2 id="map-review-travel">Map review: travel<a class="headerlink" href="#map-review-travel" title="Permanent link">&para;</a></h2>
+<p>Reviewed the map against the world bible and settled how travel works. See
+<a href="../travel/">Travel</a>.</p>
+<ul>
+<li><strong>The map is not to scale.</strong> The scale bar implied a skiff makes about 4
+  miles a day; it's replaced with travel times on each skyway.</li>
+<li><strong>Cargo skiffs make about 40 miles a day</strong> on levitation charms and sail;
+  <strong>airships</strong> twice that on sky-engines. The chain is about 260 miles across.</li>
+<li><strong>Skyways are beacon-marked air lanes.</strong> The Wardens' "lighthouses" are
+  Maker-built beacon towers on the skerries, kept by beacon-keeper families.</li>
+<li><strong>Heights:</strong> low just above the cloud sea, mid about 1,000 ft, high
+  2,000–3,000 ft. Highspire is 1,500 ft above the Shrine Isle, so the Grand
+  Pilgrim Bridge is a switchback stair with cargo cages.</li>
+<li>Added a "Getting around" section to the <a href="../../world-primer/">world primer</a>.</li>
+</ul>
+<h2 id="session-1-reveals">Session 1 reveals<a class="headerlink" href="#session-1-reveals" title="Permanent link">&para;</a></h2>
+<p>Reviewed every reveal in session 1 against the rule in
+<a href="../../campaign/#how-reveals-work"><code>../campaign.md</code></a>: each one must move the
+story forward and open a new question. Seven needed fixing, plus one
+addition.</p>
+<ul>
+<li><strong>Shrine doves follow the pieces.</strong> They split into six flocks and roost
+  wherever a piece lands. See <a href="../wildlife/farms-and-towns/">town animals</a>.</li>
+<li><strong>Clanks near the heart feel which way it lies</strong> on the night it breaks,
+  so Pell can lead the party to the crack. See <a href="../peoples/clanks/">clanks</a>.</li>
+<li><strong>Marr sends the party down</strong> with a note to Tamsin. See
+  <a href="../people/#hierophant-ysolde-marr">people</a>.</li>
+<li><strong>The Wardens left a sealed order</strong> in the shrine strongroom for the
+  heart breaking. See <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>The heart was built to break into seven set places</strong>, shown on the
+  library mural. See <a href="../overview/#the-makers">overview</a>.</li>
+<li><strong>A loose piece pulls toward the others</strong>, like a compass.</li>
+<li><strong>The tally plate</strong> counts everyone the fog takes, and records new marks
+  itself.</li>
+</ul>
+<h2 id="vhaeryss-piece">Vhaerys's piece<a class="headerlink" href="#vhaeryss-piece" title="Permanent link">&para;</a></h2>
+<p>Settled the conflict between "hoarded the piece for a thousand years" and
+all seven pieces scattering at the heartbreak.</p>
+<ul>
+<li><strong>Vhaerys waited for piece 6.</strong> The Makers set her to guard the spot on
+  Stormcrown where it would fall. It fell into her storm the night the heart
+  broke, and the storm flared white. See <a href="../islands/stormcrown/">Stormcrown</a>.</li>
+<li>In session 1, the flare is visible from the Shrine Isle, and the library
+  mural shows a dragon coiled around Stormcrown's light.</li>
+</ul>
+<h2 id="beyond-the-chain">Beyond the chain<a class="headerlink" href="#beyond-the-chain" title="Permanent link">&para;</a></h2>
+<p>Settled what the isles float over and whether anyone comes from outside.</p>
+<ul>
+<li><strong>They float over the cloud sea</strong>, as the wildlife pages already said.
+  Below the cloud tops (GM): the god's body, and nothing alive.</li>
+<li><strong>The isles are completely isolated.</strong> Beyond the outer ring is <strong>the Far
+  Grey</strong>, open cloud with nothing in it. Crews who fly straight out either
+  never return or come back in from the opposite side. GM: it's the
+  Makers' prison wall. See <a href="../travel/#beyond-the-chain">travel</a>.</li>
+<li>Added a player-safe line to the <a href="../../world-primer/">world primer</a>.</li>
+</ul>
+<h2 id="falling">Falling<a class="headerlink" href="#falling" title="Permanent link">&para;</a></h2>
+<p>Settled what happens to someone who falls off an island.</p>
+<ul>
+<li><strong>A fall is a fall forever.</strong> Nobody who goes into the cloud comes back.
+  See <a href="../travel/#falling">travel</a>.</li>
+<li><strong>Feather-fall charms</strong> slow a fall for about a minute so someone can
+  catch you. <strong>Catch-nets</strong> hang under busy bridges and docks. A slow faller
+  near the cloud tops is cloud-shark bait.</li>
+<li>GM: fallers die on the god's body far below. They aren't taken into the
+  prison, so demons never wear their faces. At the table, going over the
+  edge never comes from one failed roll; run the rescue as a countdown.</li>
+</ul>
+<h2 id="getting-down-to-the-vault">Getting down to the vault<a class="headerlink" href="#getting-down-to-the-vault" title="Permanent link">&para;</a></h2>
+<p>Settled how the party reaches the sealed vault on the god's body in Act 3.</p>
+<ul>
+<li><strong>The <em>Lark</em> dives.</strong> It's a Maker diving ship. A heart piece in the
+  socket by its helm seals its hatches and lights its keel lamp, and it can
+  go down through the cloud sea. Airship Heart-gifts turn out to be dive
+  gear. See <a href="../travel/">travel</a> and <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+<li><strong>Vey takes a Maker lift</strong> beneath the Warden's Hall. See
+  <a href="../islands/highspire/">Highspire</a>.</li>
+<li><strong>The light below:</strong> from the Underside, the vault's seal glows far under
+  the cloud, brighter each time Vey takes a piece. See
+  <a href="../islands/underside/">the Underside</a>.</li>
+</ul>
+<h2 id="playtest-session-zero-and-session-1">Playtest: Session Zero and session 1<a class="headerlink" href="#playtest-session-zero-and-session-1" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Holy ground:</strong> you can stay silent; a misleading truth "catches" in your
+  throat, and people notice; writing isn't affected. See
+  <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>Demons are known only from scripture and nursery tales.</strong></li>
+<li><strong>Seraphs draw on the god</strong>, and their power still works after the
+  heartbreak. See <a href="../factions/church-of-the-heart/">church</a>.</li>
+<li><strong>Why the heart broke:</strong> it wore out, and Vey starved it by sending fewer
+  people into the fog for ten years. After it breaks, the fog comes more
+  often. See <a href="../overview/#the-fog">overview</a>.</li>
+<li><strong>What the demons want:</strong> "Out. Home." They were here first.</li>
+<li><strong>The Warden's Hall smothers piece 7's pull.</strong> Vey has held it since the
+  first night. See <a href="../islands/highspire/">Highspire</a>.</li>
+<li>Session 1 changes: Myriad cutaways, the Seraph's blow, prepared demon
+  answers, thin tally rows, why the piece can't stay in the ring, the
+  construct bound to the ring, Marr ill until session 2.</li>
+</ul>
+<h2 id="playtest-session-2">Playtest: session 2<a class="headerlink" href="#playtest-session-2" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>The Quiet Blades</strong>, the church's secret demon-hunters, kept demons a
+  nursery tale. Hesk was their best. See <a href="../factions/church-of-the-heart/">church</a>.</li>
+<li><strong>Hesk took the <em>Lark</em> from a cult</strong> on her last hunt. See
+  <a href="../people/#mother-hesk">people</a>.</li>
+<li><strong>Marr:</strong> the Heart has been crying that it's hungry for ten years.</li>
+<li><strong>Demons come up at the seven sites and walk in the fog</strong>, which drives
+  the refugees. See <a href="../overview/#the-fog">overview</a>.</li>
+<li><strong>Thornreach:</strong> the bridge is cut, ridden tigers can be saved with
+  sunlight, and down is toward the trunk. See <a href="../islands/thornreach/">Thornreach</a>.</li>
+<li><strong>Vey's honest offer</strong> comes first. See <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>Heart-gifts:</strong> three offers per piece. See <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+</ul>
+<h2 id="playtest-session-3">Playtest: session 3<a class="headerlink" href="#playtest-session-3" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Demons drink the light:</strong> glowstone dies where they gather, so
+  Lanternfall goes dark from the crack outward. See
+  <a href="../islands/lanternfall/">Lanternfall</a>.</li>
+<li><strong>Glowstone is the god's light</strong>, found in a Maker conduit at site 3.</li>
+<li><strong>The <em>Lark</em></strong> carries a crew of 4–6 and about 30 passengers.</li>
+<li><strong>Clanks feel a nearby piece</strong> within about a mile (replacing "only on
+  the night it breaks"), so Vey wants clanks. See <a href="../peoples/clanks/">clanks</a>.</li>
+<li><strong>Losing a piece is felt:</strong> the compass goes dead, the vault light
+  brightens, the tally jumps.</li>
+<li><strong>Sunlight clears fog</strong> within the spark's range.</li>
+<li><strong>Memory cards</strong> for the archmage and <strong>Myriad as the <em>Lark</em>'s crew</strong> are
+  in <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+</ul>
+<h2 id="playtest-session-4">Playtest: session 4<a class="headerlink" href="#playtest-session-4" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Site 4 is the cult's ruin</strong> where Hesk found the <em>Lark</em>, built of
+  pull-smothering stone, so the compass never found it from above. See
+  <a href="../islands/underside/">the Underside</a>.</li>
+<li><strong>The Widow is a demon</strong> that leaked through long ago. That answers why
+  the seal leaked: it always did, a little.</li>
+<li><strong>The test dive fails</strong> a few hundred feet down until more gear is woken.</li>
+<li><strong>The pirates' paymaster:</strong> a clue (new Warden marks), not proof. With
+  proof, some Red Gull crews would mutiny. See <a href="../factions/red-gull-crews/">Red Gulls</a>.</li>
+<li><strong>Hesk guides but doesn't fight</strong> in session 4.</li>
+</ul>
+<h2 id="playtest-session-5">Playtest: session 5<a class="headerlink" href="#playtest-session-5" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Session 5 is Highspire:</strong> Vey's offer in person, clank seizures, and
+  Myriad nearly impounded. See <a href="../../campaign/"><code>../campaign.md</code></a> and
+  <a href="../islands/highspire/">Highspire</a>.</li>
+<li><strong>Vey:</strong> "I will save my people. I'd rather save yours too." He won't go
+  to holy ground or discuss the fog. See <a href="../people/#high-warden-corran-vey">people</a>.</li>
+<li><strong>The Archive</strong> reads the plates any time; the piece speaks only with
+  four or more pieces under its lens. See <a href="../islands/glass-archive/">Glass Archive</a>.</li>
+<li><strong>The thin rows:</strong> let players suspect Vey; confirm nothing until after
+  the twist.</li>
+</ul>
+<h2 id="playtest-session-6">Playtest: session 6<a class="headerlink" href="#playtest-session-6" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Piece 5 is in the Archive's lens chamber</strong>, hidden by Tamsk; its glass
+  smothers the pull. Piece 5 counts toward the four needed. See
+  <a href="../islands/glass-archive/">Glass Archive</a>.</li>
+<li><strong>The god speaks in first person</strong>, is a prisoner too, and stays silent
+  when asked about another way. See <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>Demons attack</strong> the Archive, drawn by the voice, while Red Gulls try for
+  piece 5.</li>
+<li><strong>Seraphs</strong> can speak to the heart through prayer after the twist. See
+  <a href="../factions/church-of-the-heart/">church</a>.</li>
+<li><strong>The truth can spread</strong>, with consequences across the isles.</li>
+</ul>
+<h2 id="playtest-session-7">Playtest: session 7<a class="headerlink" href="#playtest-session-7" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Session 7 is the race for Stormcrown:</strong> a Watch blockade, the clans,
+  and the way through the storm. See <a href="../islands/stormcrown/">Stormcrown</a>.</li>
+<li><strong>One mutinous Red Gull crew joins</strong>; Sev Arrow becomes a personal enemy.</li>
+<li><strong>Vey can't be taken yet</strong>, but the Archivists' sworn finding condemns
+  him. See <a href="../factions/archivists/">Archivists</a>.</li>
+<li><strong>The founders' record</strong> proves the secret oath; its torn last page ends
+  "…save the one who went down willing."</li>
+<li><strong>Prayer gives feelings, not words</strong>, off holy ground.</li>
+<li><strong>All of Highspire is spared</strong>, the Lowtiers included.</li>
+</ul>
+<h2 id="playtest-session-8">Playtest: session 8<a class="headerlink" href="#playtest-session-8" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Vhaerys is bound</strong>, not rewarded: she must defend piece 6 until someone
+  takes it, and wants to lose. The party can kill or free her. See
+  <a href="../islands/stormcrown/">Stormcrown</a>.</li>
+<li><strong>She reveals half the willing heart</strong>, recognizes the archmage at once,
+  and grants a falcon-bearer one true answer.</li>
+<li><strong>The <em>Lark</em> fights with crew stations.</strong></li>
+<li><strong>If the party loses</strong>, she spares them and the Watch takes piece 6.</li>
+<li>Full notes in <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+</ul>
+<h2 id="playtest-session-9">Playtest: session 9<a class="headerlink" href="#playtest-session-9" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>Act 3 runs</strong> Highspire (9), the dive (10), the vault (11), the choice
+  (12). Level 8 comes at Highspire. See <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+<li><strong>Vey's plan:</strong> a lesser heart from three or more pieces, bound to
+  Highspire alone. See <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>The allies ledger</strong> turns earned goodwill into assets for the assault.</li>
+<li><strong>Left broken,</strong> the god dies over a year and the isles sink.</li>
+<li><strong>Hesk</strong> dives with the party and breaks her vow in the vault.</li>
+<li><strong>The assault</strong> is on the Warden's Hall, not the city. See
+  <a href="../islands/highspire/">Highspire</a>.</li>
+</ul>
+<h2 id="playtest-session-10">Playtest: session 10<a class="headerlink" href="#playtest-session-10" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>The god's body</strong> is a dead land with a field of the fallen under each
+  island, and the god's hand curled around the vault.</li>
+<li><strong>The dive</strong> succeeds with four or more pieces aboard; airship gifts
+  remove hazards. The session 4 test dive must come before piece 4. See
+  <a href="../islands/underside/">the Underside</a>.</li>
+<li><strong>Light is air</strong> on the body. See <a href="../wildlife/cloud-sea/">the cloud sea</a>.</li>
+<li><strong>Myriad flew the archmage down</strong> a thousand years ago and came back
+  without him; that's why Ilvane caged her.</li>
+<li><strong>Sev Arrow and the Watch</strong> hold the vault's approach. See
+  <a href="../factions/red-gull-crews/">Red Gulls</a>.</li>
+</ul>
+<h2 id="playtest-session-11">Playtest: session 11<a class="headerlink" href="#playtest-session-11" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>.</p>
+<ul>
+<li><strong>The vault</strong> holds the seven-sided socket, the Makers' records and the
+  archmage's remains, half grown into the stone.</li>
+<li><strong>The willing heart</strong> needs all seven pieces and a broken heart; Vey's
+  crime made it possible. See <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>The volunteer becomes the lock</strong>, still reachable through Seraphs and
+  holy ground; anyone truly willing can do it.</li>
+<li><strong>The vault is holy ground</strong>, so Vey can't lie, and can be turned or
+  fought. He knew only the legend of the failed Maker. See
+  <a href="../people/#high-warden-corran-vey">people</a>.</li>
+<li><strong>Peace with the demons</strong> stays an epilogue thread.</li>
+</ul>
+<h2 id="playtest-session-12">Playtest: session 12<a class="headerlink" href="#playtest-session-12" title="Permanent link">&para;</a></h2>
+<p>Answers chosen from the <a href="../../playtest-log/">playtest log</a>, which is now
+complete.</p>
+<ul>
+<li><strong>The new heart keeps the isles up</strong> and the sun moving; the god's body
+  stays as bedrock. See <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>Restoring the old way</strong> means the isles must choose who goes, in the
+  open.</li>
+<li><strong>The seat</strong> is settled out of character first, and can pass to another
+  willing heart.</li>
+<li><strong>Vey</strong> offers himself if turned, or stands trial.</li>
+<li><strong>Vey's ending</strong> honors his session 5 offer; the epilogue is one image
+  per player, then the world. See <a href="../../campaign/"><code>../campaign.md</code></a>.</li>
+</ul>
+<h2 id="session-2-run-sheet">Session 2 run sheet<a class="headerlink" href="#session-2-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-02-the-lark/">session 2</a> in full and playtested
+it (round 2 of the <a href="../../playtest-log/">playtest log</a>).</p>
+<ul>
+<li><strong>New NPCs:</strong> Captain Orla Venn, Elder Bramm Oakhollow, Tansy.</li>
+<li><strong>The <em>Lark</em></strong> is about 60 feet long.</li>
+<li><strong>Hesk's lessons:</strong> demons hate light; Whisperlings break when their
+  leader falls; the Borrowed can't cross running water.</li>
+<li><strong>Sun-moss lanterns</strong> can burn a rider out, slowly. See
+  <a href="../wildlife/thornreach-jungle/">the jungle</a>.</li>
+<li><strong>The first Heart-gift offers:</strong> Rootfast, the canopy hull, the tree's
+  mercy.</li>
+</ul>
+<h2 id="session-3-run-sheet">Session 3 run sheet<a class="headerlink" href="#session-3-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-03-lanternfall/">session 3</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>New names:</strong> Ninebolt, First Mate Corrie Wake, the Lamp-eater, the
+  light-drinkers, the Hollow.</li>
+<li><strong>The keel lamp</strong> can be lit without a piece once a session, at a Stress
+  each (Myriad's memory).</li>
+<li><strong>Clanks feel faintly through smothering stone</strong> within a mile. See
+  <a href="../peoples/clanks/">clanks</a>.</li>
+<li><strong>The Heart-gift offers:</strong> Glowsight, the keel lamp's first ring, the last
+  light.</li>
+</ul>
+<h2 id="session-4-run-sheet">Session 4 run sheet<a class="headerlink" href="#session-4-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-04-the-underside/">session 4</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>New names:</strong> Granny Cleat, Bosun Harl, the web-walkers.</li>
+<li><strong>The Wardens keep a copy of the seven-lights mural</strong>; a Warden family's
+  disowned son stole it and founded the cult. Closes the open question
+  about how the cult knew. See <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>The Widow talks</strong>, and the party chooses to kill or spare her.</li>
+<li><strong>A late dive</strong> (after piece 4) reaches only the god's hand.</li>
+<li><strong>The Heart-gift offers:</strong> Ropewalker, the sealed hatches, the Widow's
+  catch.</li>
+</ul>
+<h2 id="session-5-run-sheet">Session 5 run sheet<a class="headerlink" href="#session-5-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-05-highspire/">session 5</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>New names:</strong> Lieutenant Dace Morrow, Hob Varrick, Kettle, Wren Vey,
+  Lady Isarre Coyle. See <a href="../islands/highspire/">Highspire</a>.</li>
+<li><strong>Vey has a daughter</strong>, Wren. See <a href="../people/#high-warden-corran-vey">people</a>.</li>
+<li><strong>Sev Arrow boards the <em>Lark</em></strong> on her own initiative; Vey didn't order
+  it, and keeps his word.</li>
+<li><strong>Lady Coyle</strong> will command the Stormcrown blockade.</li>
+<li><strong>Brask's sealed order</strong> sits broken open on Vey's desk.</li>
+</ul>
+<h2 id="session-6-run-sheet">Session 6 run sheet<a class="headerlink" href="#session-6-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-06-the-glass-archive/">session 6</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>The god's prepared answers</strong>, including "They know when I'm coming.
+  They send who they choose out to meet me."</li>
+<li><strong>How the Wardens choose:</strong> beacon warnings, then assignments and summons
+  timed to send the chosen into the fog. See <a href="../overview/#the-fog">overview</a>.</li>
+<li><strong>The voice runs on an 8-round countdown</strong> during the demon siege, and
+  stops if fewer than four pieces remain in the cradle.</li>
+<li><strong>The Heart-gift offers:</strong> Truth-ear, the keel lamp's second ring, the
+  honest hour.</li>
+</ul>
+<h2 id="session-7-run-sheet">Session 7 run sheet<a class="headerlink" href="#session-7-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-07-the-race-for-stormcrown/">session 7</a> in
+full and playtested it.</p>
+<ul>
+<li><strong>New names:</strong> Captain Mags Harrow and the <em>Lowtide</em>, Clan-mother Halvi
+  Stormbreath, the Ladder, Spark, the <em>Resolute</em>.</li>
+<li><strong>Venn quits the Watch</strong> and warns the party; Morrow can be turned. See
+  <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>Why Vhaerys doesn't sink the blockade.</strong> See <a href="../islands/stormcrown/">Stormcrown</a>.</li>
+<li><strong>Lady Coyle</strong> can be held at the Archive as a witness.</li>
+</ul>
+<h2 id="session-8-run-sheet">Session 8 run sheet<a class="headerlink" href="#session-8-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-08-vhaerys/">session 8</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>Vhaerys</strong> uses the Young Ice Dragon stat block as a storm dragon, with
+  Bound and Worn features, in two phases.</li>
+<li><strong>Kill, free or leave her bound:</strong> killing her fades the storm (and the
+  water) until the sun returns; freeing her keeps the storm and adds her
+  to the allies ledger. See <a href="../islands/stormcrown/">Stormcrown</a> and
+  <a href="../water/">water</a>.</li>
+<li><strong>Card 6</strong> and Myriad's memory of flying the archmage up to ask a favor.</li>
+<li><strong>The Heart-gift offers:</strong> Stormcaller, the storm-keel, the Storm-Mother's
+  breath.</li>
+</ul>
+<h2 id="session-9-run-sheet">Session 9 run sheet<a class="headerlink" href="#session-9-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-09-the-warden-s-hall/">session 9</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>The allies ledger</strong> as a table: each earned ally's asset in the
+  assault.</li>
+<li><strong>The sealed order</strong> is the founders' contingency: Vey's plan is nine
+  hundred years old. Closes the open question. See
+  <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>The Hall's Maker guardians</strong> use the SRD Vault Guardian stat blocks.</li>
+<li><strong>Vey cuts the lift</strong> behind him. A PC who follows becomes a hostage.</li>
+<li><strong>Card 7</strong> comes in two halves.</li>
+<li><strong>The Heart-gift offers:</strong> the Warden's word, the keel lamp's third ring,
+  Sunrise.</li>
+</ul>
+<h2 id="session-10-run-sheet">Session 10 run sheet<a class="headerlink" href="#session-10-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-10-the-dive/">session 10</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>The dive countdown</strong> has six hazards, each removed by a specific
+  airship gift. With fewer than four pieces aboard, it still succeeds, at a
+  terrible price.</li>
+<li><strong>The fields of the fallen</strong> lie under each island; the Long Stair's
+  pilgrims lie under the Shrine Isle.</li>
+<li><strong>Holding your breath</strong> off the lit veins: one free round, then a Hit
+  Point a round.</li>
+<li><strong>Sev Arrow ends at the vault's approach</strong>, with no lift to run to.</li>
+<li><strong>Hesk carries her wrapped blade</strong> to the vault door.</li>
+</ul>
+<h2 id="session-11-run-sheet">Session 11 run sheet<a class="headerlink" href="#session-11-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-11-the-vault/">session 11</a> in full and
+playtested it.</p>
+<ul>
+<li><strong>The vault's walls</strong> hold eight readings, from the prison to the old
+  ones; one per round while Hesk holds the door.</li>
+<li><strong>The Makers wrote the founders' order</strong> and left it for whoever kept the
+  bridges after them. See <a href="../factions/wardens-of-highspire/">Wardens</a>.</li>
+<li><strong>Card 7's second half</strong>; how the voice reached the kid is Scott's to
+  decide (default: a family glowstone lamp).</li>
+<li><strong>Turning Vey</strong> on holy ground, or fighting him with the half-bound heart
+  (Oracle of Doom, reskinned).</li>
+</ul>
+<h2 id="session-12-run-sheet">Session 12 run sheet<a class="headerlink" href="#session-12-run-sheet" title="Permanent link">&para;</a></h2>
+<p>Wrote <a href="../../sessions/session-12-the-choice/">session 12</a> in full and
+playtested it. All twelve sessions now have full run sheets, linked from
+<a href="../../campaign/"><code>../campaign.md</code></a>.</p>
+<ul>
+<li><strong>The four endings</strong>, each with a voice in the vault, and who can offer to
+  take the seat (any PC, Hesk, a turned Vey, the archmage, Myriad).</li>
+<li><strong>The god's spirit is freed</strong>; whether that's death, nobody can say.</li>
+<li><strong>The kid keeps his magic</strong> if the archmage leaves.</li>
+<li><strong>Marr admits she heard the Heart; Tamsin leads the Listeners.</strong></li>
+<li><strong>The epilogue:</strong> one image per player, then the isles.</li>
+</ul>
+<h2 id="why-sunlight-beats-the-fog">Why sunlight beats the fog<a class="headerlink" href="#why-sunlight-beats-the-fog" title="Permanent link">&para;</a></h2>
+<p>Settled the open question.</p>
+<ul>
+<li><strong>The heart's light and its hunger are the same power.</strong> Fed, it shines
+  (the sun, glowstone); hungry, it reaches up as fog. Where its light is, its
+  hunger can't be. See <a href="../overview/#the-fog">overview</a>.</li>
+<li><strong>Glowstone keeps fog off a little.</strong> Lanternfall's lit tunnels have never
+  had fog, and fishers keep a glowstone lamp in the window. See
+  <a href="../islands/lanternfall/">Lanternfall</a>.</li>
+<li>Added the lamp-in-the-window custom to the
+  <a href="../../world-primer/">world primer</a> (player-safe).</li>
+</ul>
+<h2 id="who-closed-the-far-grey">Who closed the Far Grey<a class="headerlink" href="#who-closed-the-far-grey" title="Permanent link">&para;</a></h2>
+<p>Settled the open question, and with it what happened to the Makers.</p>
+<ul>
+<li><strong>The Makers closed it from the outside.</strong> They came from beyond the sky,
+  caged the old ones here to protect their own world, brought every living
+  thing (the islanders' ancestors included), then went home through the
+  fold and shut it behind them. Only the archmage and Ilvane stayed. See
+  <a href="../travel/#beyond-the-chain">travel</a> and <a href="../overview/#the-makers">overview</a>.</li>
+<li><strong>Horses</strong> appear in Maker murals because the Makers had them at home. See
+  <a href="../wildlife/">wildlife</a>.</li>
+<li><strong>A ninth reading</strong> on the vault's walls, "The leaving," in
+  <a href="../../sessions/session-11-the-vault/">session 11</a>.</li>
+<li>Whether the Makers' world is still out there is left unanswered on
+  purpose.</li>
+</ul>
+<h2 id="what-the-demons-really-are">What the demons really are<a class="headerlink" href="#what-the-demons-really-are" title="Permanent link">&para;</a></h2>
+<p>Settled the last open question from the campaign file.</p>
+<ul>
+<li><strong>The old ones are starved light-eaters:</strong> the sky's first life, creatures
+  of light that fed on the sun, caged in the dark because they were dimming
+  the Makers' own sun. A thousand years without light twisted them into
+  light-drinkers wearing stolen faces. See <a href="../overview/#holy-ground">overview</a>.</li>
+<li><strong>The Widow remembers falling</strong> out of the sky when the cage closed. See
+  <a href="../wildlife/tunnels-and-underside/">tunnels and Underside</a>.</li>
+<li><strong>The vault's eighth reading</strong> and <strong>session 12's epilogue</strong> now say so: a
+  willing heart could feed them light, slowly.</li>
+</ul>
+<h2 id="a-thousand-years-of-stolen-ones">"A thousand years of stolen ones"<a class="headerlink" href="#a-thousand-years-of-stolen-ones" title="Permanent link">&para;</a></h2>
+<p>Settled the conflict between the campaign file's "a thousand stolen ones"
+and the fog toll (about 120 a year, so about 120,000 over a thousand
+years, countable on the tally plate). The line now reads <strong>"one willing
+heart instead of a thousand years of stolen ones"</strong> in
+<a href="../../campaign/"><code>../campaign.md</code></a> and the <a href="../overview/">overview</a>. It
+matches the tally plate's thousand rows.</p>
+<h2 id="map-review-after-the-run-sheets">Map review after the run sheets<a class="headerlink" href="#map-review-after-the-run-sheets" title="Permanent link">&para;</a></h2>
+<p>Rechecked both maps against the full campaign. Geography, heights, routes,
+bridges, coves and travel times were already accurate. Added what the new
+lore needed. See <a href="../../maps/"><code>../maps/README.md</code></a>.</p>
+<ul>
+<li><strong>Both maps:</strong> the Far Grey labeled on the west edge.</li>
+<li><strong>GM map:</strong> site labels updated (the conduit, the cult's ruin, the lens
+  chamber, under the court); dashed rings on the three sites hidden from the
+  compass; the cut Thornreach bridge; the Ladder; the vault in the god's hand
+  and the Maker lift in the profile inset.</li>
+<li>PNGs re-exported.</li>
+</ul>
+<h2 id="the-knot">The Knot<a class="headerlink" href="#the-knot" title="Permanent link">&para;</a></h2>
+<p>Added <a href="../islands/the-knot/">the Knot</a>, a drifting town of airships and skiffs
+lashed together off the skyways, combining all three ideas for it.</p>
+<ul>
+<li><strong>The Deck</strong>: an everyday market with no Warden tolls, which the outer isles
+  depend on for cheap barley.</li>
+<li><strong>The Holds</strong>: the illicit trade below decks (stolen storm-bird chicks,
+  unlicensed relics, forged clank free-papers). It won't sell drift-whale
+  parts or people.</li>
+<li><strong>The Moot</strong>: the Red Gull captains' gathering, which makes the Knot their
+  mobile base.</li>
+<li><strong>Law</strong>: the Knot's Peace, enforced by being <strong>cut loose</strong>; deals sealed by
+  the knot-oath, because there's no holy ground.</li>
+<li><strong>History</strong>: founded about 140 years ago around the <em>Relief</em>, a relief
+  barge stolen by Rising survivors; burned by the Watch about 40 years ago.</li>
+<li><strong>GM</strong>: the Watch stopped hunting the Knot ten years ago because Vey pays
+  the Gulls partly in its safety; Lashmaster Ivo Brack suspects it.</li>
+<li>Linked from the Red Gulls, Ruin-runners, Underside, outer isles, food,
+  travel, storm-birds and people pages.</li>
+<li><strong>Brought up to date with the run sheets:</strong> leaving the Knot alone is one of
+  Sev Arrow's terms in the deal she made alone; the crews' mutiny after
+  session 6 happens at a Moot on the Knot, where Mags Harrow stands up and
+  Brack cuts the <em>Gullwing</em> loose. The Net is the isles' biggest catch-net.</li>
+</ul>
+<h2 id="prologues">Prologues<a class="headerlink" href="#prologues" title="Permanent link">&para;</a></h2>
+<p>Wrote a solo <a href="../../sessions/prologues/">prologue</a> for each character,
+each set at a different time, to play between Session Zero and session 1.</p>
+<ul>
+<li><strong>Myriad</strong> (about 1,000 years ago): her first day and first flight in the
+  <em>Lark</em>, with Ilvane and the archmage unnamed.</li>
+<li><strong>Brea</strong> (about 12 years ago): the fog-duty summons that took the Rim
+  House's oldest orphans on Fallow. Replaces the necro-plague.</li>
+<li><strong>Pat's ranger</strong> (about 6 years ago): the storm-falcon chooses them, on
+  Stormcrown's cliffs or in the Knot's Holds.</li>
+<li><strong>Mark's Seraph</strong> (3 years ago): Aldo Reed, Tamsin's brother, goes into
+  the fog on a Warden work-chit; Marr sees Mark feel the Heart.</li>
+<li><strong>The con-man</strong> (about 2 years ago): sells a dyed gull as a falcon on the
+  Knot, and sees Sev Arrow paid in new Warden marks.</li>
+<li><strong>Mark's Rogue</strong> (about 1 year ago): robs a guest at Mother Hesk's, and
+  she disarms him with a bread knife.</li>
+<li><strong>Scott's kid</strong> (about 6 months ago): the archmage wakes in his head on
+  Bell during a fog night. Scott decides how the voice got there.</li>
+</ul>
+<h2 id="module-chapters">Module chapters<a class="headerlink" href="#module-chapters" title="Permanent link">&para;</a></h2>
+<p>Split the <a href="../../module/">module PDF</a>'s text into one markdown file
+per chapter in <code>module/chapters/</code>, so the book can be edited directly and
+rebuilt. <code>build.py</code> now reads only the chapters; <code>refresh.py</code> copies a
+chapter across again from the wiki when asked. Added the Knot to the
+gazetteer (78 pages now).</p>
+<h2 id="npcs-for-every-island">NPCs for every island<a class="headerlink" href="#npcs-for-every-island" title="Permanent link">&para;</a></h2>
+<p>Added <a href="../npcs/">NPCs</a>: ten ready-to-use NPCs for each of the nine
+locations, 90 in all, each with a want, a use, a line of dialogue and
+often a GM-only secret tied to the campaign. They fill gaps the sessions
+left unnamed (the Keeper deacon who carries Marr's note, the fence in
+Mark's prologue, the Knot's chapel-skiff priest, the beacon-keeper who saw
+the Rim House children go) and add some new clues: Liesl Varga's charts
+show the sun dimming for ten years, Pim Ardo's ledgers show Highspire
+stockpiling glowstone, and Doran Weatherby's map shows Thornreach's trees
+planted in rows. All 90 names are in the glossary.</p>
+<h2 id="pats-galapa-hermit">Pat's galapa hermit<a class="headerlink" href="#pats-galapa-hermit" title="Permanent link">&para;</a></h2>
+<p>Pat built his ranger: a galapa Beastbound ranger, a wise old hermit who's
+been alone with his storm-falcon too long. Reworked
+<a href="../../sessions/prologues/pat/">his prologue</a>: about 10 years ago, chick
+thieves wreck on Nettle below his hut, a stolen chick chooses him, and
+Halvi Stormbreath and Daska Ironquill arrive hunting the thieves. The
+Ridgeborne and Knot versions are gone. He comes to Heartsday for his one
+market trip a year (session 1), and Sabeth Moorwind on Nettle counts him a
+friend.</p>
+<p>Pat's sheet arrived: the ranger is <strong>Esites Two-Paths</strong>, galapa,
+Wanderborne, with <strong>Shadow</strong> (a hawk on the sheet, played as a
+storm-falcon). As a Wanderborne nomad he now wanders the outer ring and
+camps on Nettle every autumn rather than living there. The prologue uses
+his features (Retract, Hold Them Off, Nomadic Pack, Gifted Tracker) and
+offers Shadow's two blank companion Experiences.</p>
+<h2 id="encounter-battle-maps">Encounter battle maps<a class="headerlink" href="#encounter-battle-maps" title="Permanent link">&para;</a></h2>
+<p>Added <a href="../../maps/encounters/">encounter maps</a>: 14 square-grid
+battle maps for the major fights, 1 square = 5 ft. They cover the library
+skirmish and the heart chamber (session 1), the trunk tree (2), Dagny's
+barricade and the conduit (3), the Widow's hall (4), Highspire's sky-dock
+(5), the lens chamber (6), the <em>Resolute</em>'s deck (7), Stormcrown's peak
+and Vhaerys's back (8), the Warden's Hall court (9), the god's palm (10)
+and the vault (11). Each has a player PNG for virtual tabletops, a GM PNG
+with a numbered key and enemy start positions, and a letter-size print
+PDF at 1 inch per square. There's also a GM map book with every map and
+its key. The README lists the ranges in squares (Close is 6, Far is 12).
+Every fight's section in the session files links to its map. The maps are
+generated by <code>build_maps.py</code> from <code>maps.py</code>; edit those, not the images.
+New details the maps fix in place: the seep and the old drift at the
+barricade, the glowstone seams numbered in the order they die, the
+Widow's silk cradle hanging 15 ft up, the pit around piece 7 being 10 ft
+deep, and the court's guardian plinths.</p>
+<p>The encounter maps are now in the module too: Appendix D gives each one a
+page, with the GM version, its key and the start positions
+(<code>module/chapters/22-appendix-d-maps.md</code>). <code>build_maps.py</code> rewrites those
+pages whenever the maps are rebuilt. The module's build script now prints
+a caption under a map image, and shrinks very large images so the PDF stays
+under GitHub's 10 MB preview limit. The module PDF itself hasn't been
+rebuilt yet.</p>
+<h2 id="gm-answers-to-the-open-questions-2026-12-20">GM answers to the open questions (2026-12-20)<a class="headerlink" href="#gm-answers-to-the-open-questions-2026-12-20" title="Permanent link">&para;</a></h2>
+<p>Jamie answered most of the open questions. There are dozens of islands, but
+only twelve outer isles are big enough to live on. The Hungry Year is
+confirmed, with the details blurred by time, so every teller gives their
+own family's version. Archwarden Selwyn Iravel is the elven elder held on
+standby as a second source for the twist. The drift-whales gather at the
+Shrine Isle but don't track heart pieces, so they can't become a red
+herring. The hush-owl clue, the storm-falcon and the prologue details stand
+as written, and Tim probably won't play Brea. Still open: the wildlife
+canon and the Knot.</p>
+<h2 id="decisions-from-the-module-review-2026-12-20">Decisions from the module review (2026-12-20)<a class="headerlink" href="#decisions-from-the-module-review-2026-12-20" title="Permanent link">&para;</a></h2>
+<p>Jamie settled the questions raised by the module review
+(<code>../module-review-2026-12-20.md</code>). Wildlife and the Knot are canon; the
+Knot is both a session 4 lead-in and the Gulls' Act 2 base, public in the
+primer but unmarked on the map. The tally plate jumps when Vey takes a
+piece because the jailer feeds harder. Mockers falling silent on holy
+ground is folklore. The campaign ends at level 8, and Mark hears so at
+Session Zero. The eleven missing world-bible pages will go into the
+gazetteer. A party reaching the Archive with one piece or none gets card 5
+and Selwyn instead of the voice. Nothing is left in the open questions.</p>
+<h2 id="module-pass-2026-12-20">Module pass (2026-12-20)<a class="headerlink" href="#module-pass-2026-12-20" title="Permanent link">&para;</a></h2>
+<p>Brought the module up to date with the review (<code>../module-review-2026-12-20.md</code>)
+and the day's decisions, and rebuilt the PDF (126 pages, 9.7 MB; it was
+78 pages from December 8). Sources fixed first, then every chapter
+refreshed:</p>
+<ul>
+<li><strong>The god's fate</strong> now follows playtest R12.1: its spirit goes free, its
+  body stays as bedrock, and nobody can say whether that's death.</li>
+<li><strong>Native life:</strong> memory card 2, Part 1 and Tim's prologue now say the
+  Makers planted the forests, herds and fields; the cloud sea's life was
+  already there.</li>
+<li><strong>The players:</strong> Session Zero, Part 1, Episode 1 and the introduction now
+  treat Pat's Esites and Tim's Myriad (a Faerie Sorcerer) as settled, and
+  suggest Wizard for Scott's archmage. Brea and the con-man stay in Part 1
+  as unused concepts. Episode 1 gives Myriad her waking details, the
+  "little pilot" scrap and the bond with whoever opens the cage, and
+  Appendix C has a new Myriad card for Episode 1.</li>
+<li><strong>Drift-whales:</strong> a one-time, optional sight in Episode 1's heartbreak,
+  marked as an omen, not a clue.</li>
+<li><strong>Appendix B</strong> now has a scene column and every fight, including those
+  that were written as lists (Episodes 1, 2 and 4 now use tables) and
+  Episode 12's optional last fight. Episode 1's skirmish is 4 points, as
+  its rows add up to.</li>
+<li><strong>Appendix A</strong> says gifts are lost with their pieces and the party levels
+  either way.</li>
+<li><strong>Part 2</strong> now includes food, water, the five peoples and the four
+  wildlife pages.</li>
+<li><strong>Appendix D</strong> explains the charts, grid ranges and the player files.</li>
+<li><strong>build.py</strong> now renders bullet lists inside GM boxes; 50 of them had
+  been running together as one paragraph.</li>
+</ul>
+<p>Still open from the review: a player handout of the primer without the
+campaign title in its footer, and a short "agreed with the group" summary
+in Part 1.</p>
+<h2 id="players-primer-handout-2026-12-20">Players' primer handout (2026-12-20)<a class="headerlink" href="#players-primer-handout-2026-12-20" title="Permanent link">&para;</a></h2>
+<p>Added <code>module/skyreach-isles-players-primer.pdf</code>, a 5-page players'
+handout: a cover with the players' chart, the world primer, and the chart
+at full page. It never names the campaign: the cover has no code, the
+footer reads "The Skyreach Isles", and the PDF's metadata matches. The
+primer's GM process note is left out. <code>build.py</code> now takes <code>--chapters</code>
+to build from another folder, and <code>refresh.py handout</code> regenerates the
+primer chapter from <code>world-primer.md</code>. The module's Appendix F still
+carries the module footer, so hand out this file instead.</p>
+<h2 id="myriad-found-dormant-and-marks-sheet">Myriad found dormant, and Mark's sheet<a class="headerlink" href="#myriad-found-dormant-and-marks-sheet" title="Permanent link">&para;</a></h2>
+<p>Myriad has <strong>no solo prologue</strong> now (decided 2026-12-21). She's found
+<strong>dormant</strong> in session 1: the heartbreak only stirs her, and she wakes when
+a PC touches her cage, throwing off defensive lightning. The PC who wakes
+her is the first face she sees. Tim gets a
+<a href="../../sessions/prologues/tim/#myriad-the-memory-handout">memory handout</a>
+instead: what she remembers (the Maker's voice, "to assist in the hunt",
+"touch nothing until I say", "little pilot") and what she doesn't. The old
+first-flight prologue is kept as GM backstory that comes back through
+memory cards.</p>
+<p>Mark sent his sheet: <strong>Leo Hyland</strong>, a simiah Wildborne Brawler
+(Juggernaut). Recorded in player characters.
+Neither of Mark's prepared prologues (Seraph, Rogue) fits him yet.</p>
+<p>The module's refresh script now turns the run sheets' battle-map links
+into "encounter map NN in Appendix D".</p>
+<h2 id="leo-hylands-prologue">Leo Hyland's prologue<a class="headerlink" href="#leo-hylands-prologue" title="Permanent link">&para;</a></h2>
+<p>Mark's new prologue is
+<a href="../../sessions/prologues/mark/#brawler-the-tigers-rite">the tiger's rite</a>,
+on Thornreach about five years ago. Leo holds a bough-tiger down with his
+bare hands so <strong>Hollin Oakhollow</strong>, Elder Bramm's grandson, can make the
+rite's clean kill. Bramm gives him a place at the rite fire, and the job of
+carrying the firbolgs' sun-moss lanterns to light the Long Stair every
+Heartsday. That's why he's on the Shrine Isle in session 1, and the bridge
+is cut behind him that night. Session 2 now greets Leo by name and lets him
+lead the rite's chant. The Seraph and Rogue prologues are kept as spares.</p>
+<p>Still open: Mark's Seraph hooks (Marr's question in session 2, and the
+voice in his prayers from session 6 on) need a new owner or a rework.</p>
+<h2 id="the-gods-voice-through-leos-hands">The god's voice, through Leo's hands<a class="headerlink" href="#the-gods-voice-through-leos-hands" title="Permanent link">&para;</a></h2>
+<p>Mark plays a brawler, so the thread written for a Seraph now runs through
+<strong>Leo</strong>. In his prologue, holding the tiger, he feels a second, giant
+heartbeat under the tiger's: the god, felt through the tree. He feels it
+stop at the heartbreak (session 1). Marr asks him what he felt, swears
+him to silence and gives him her <strong>heartwood token</strong>, which stands in for
+church authority later (sessions 2, 5, 6). Each piece beats in his hands.
+From session 6 he talks back by laying his bare hands on a piece or a
+living thing: feelings off holy ground, words on it. The god tells him
+why: "You held one of mine while its heart stopped... I hold too."
+Sessions 7, 10, 11 and 12 now use "when Leo listens" where they had
+Mark's prayers, and session 12 notes that "the one who holds" is a natural
+willing heart, never pushed. The church page and the campaign file record
+that the god can reach someone it has felt directly, not only Seraphs.</p>
+<h2 id="catching-up-with-leo-2026-12-21">Catching up with Leo (2026-12-21)<a class="headerlink" href="#catching-up-with-leo-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>After Mark's Leo Hyland went in (PRs #66–#68), brought along what those
+changes missed: the introduction's players paragraph names Leo; the Myriad
+"Waking" card is gone from Appendix C, since Tim's memory handout now
+covers her first memories; Episode 1's Borrowed face no longer assumes the
+Seraph prologue; the Underside NPC page calls Orsolo Brine's job the spare
+Rogue prologue's. Rebuilt the module PDF and the players' primer.</p>
+<h2 id="every-prologue-ends-with-the-fall-2026-12-21">Every prologue ends with the fall (2026-12-21)<a class="headerlink" href="#every-prologue-ends-with-the-fall-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>GM decision: each solo prologue ends on the top landing of the Long Stair
+at the moment the heart breaks, and the character falls into the crack,
+so session 1 starts with everyone in the same place, Myriad included.</p>
+<ul>
+<li><strong>The prologues</strong> share a new last scene, "Heartsday eve" (about 15
+  minutes, in <code>sessions/prologues/README.md</code>): why the character is at the
+  vigil and what ties them to it, asked of the player in play; the same
+  top landing every time (Pell, Sister Tamsin and her brother's
+  work-chit, the other PCs glimpsed but not met); the heartbreak read the
+  same way; then the fall. Pat's, Scott's and Leo's prologues each have
+  their own version: the trapper's candle and Shadow screaming before the
+  beat stops; the family at the doors and the archmage's one word, "No";
+  Leo hanging the last lantern and feeling the beat stop like a blow.
+  Spares end the same way.</li>
+<li><strong>Session 1</strong> now opens with the fall: a one-minute Myriad cutaway, the
+  landing in the reading hall beside the torn wall of Ilvane's study, and
+  the archmage waking. Myriad is still found dormant, as Tim asked, but in
+  the first minutes. The Long Stair crowd-crush countdown is cut; the
+  party hears about the crush when they climb back up the Maker shaft,
+  where Tamsin comes down on a rope to meet them (Marr's note now reads
+  "Let her go down"). Scenes are now: 1. The fall, 2. The study, 3. The
+  Maker library, 4. The heart chamber, 5. The climb, and dark.</li>
+<li><strong>The Borrowed</strong> now wears Aldo Reed's face with his work-chit, since
+  every PC met Tamsin on the landing; the trapper and the kid's neighbor
+  remain options.</li>
+</ul>
+<h2 id="full-review-after-the-prologue-change-2026-12-21">Full review after the prologue change (2026-12-21)<a class="headerlink" href="#full-review-after-the-prologue-change-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>Checked the sources, the module chapters, the PDF and the wiki against
+Leo Hyland, Myriad found dormant, and every prologue ending with the fall.
+Fixed what had gone stale: session 2's prep (no Stair to save; Tamsin met
+the party on the climb), the Shrine Isle page and the people page (Marr's
+note is now "Let her go down", sent after the fall), the campaign's Act 1
+summary (the PCs glimpse each other on the landing and meet in the
+library), Tim's handout plants (the archmage speaks as they land), Session
+Zero (every prologue ends with the fall; settle Leo's village), the player
+roster, the session notes' prep, and the open questions. In the module:
+the introduction now explains the prologues and the fall and points
+players to the separate primer handout; Appendix F says not to copy its
+pages, since the footer names the campaign; Appendix D points to the
+online wiki for map files. The episodes' "if Tim isn't playing Myriad"
+fallbacks stay, in case plans change.</p>
+<h2 id="session-zero-teaches-the-rules-2026-12-21">Session Zero teaches the rules (2026-12-21)<a class="headerlink" href="#session-zero-teaches-the-rules-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>It's everyone's first time with Daggerheart, so Session Zero now ends with
+a non-canon <strong>practice run, "the goat skiff"</strong> (45–60 minutes, after a
+break): the characters guard Old Wenna's cargo skiff through a squall
+(action rolls, Hope and Fear, Experiences, Help an Ally, a group action
+roll, a countdown), fight off skiff-jackers (2 Jagged Knife Bandits and a
+group of Lackeys, 5 Battle Points: spotlight, attacks, Evasion,
+thresholds, Armor, Stress, Fear, a tag team roll), then take a short rest
+and talk through death moves. Everything resets afterward. Characters is
+trimmed to 45–60 minutes and Connections to 15, since Pat and Leo are
+built; the session runs about three and a half hours. Tim chooses whether
+Myriad plays in the practice, since she's meant to be found dormant.</p>
+<p>The players' handout gains a one-page rules sheet, "How to Play: the
+Basics", with rulebook page numbers, to print for the table.</p>
+<h2 id="myriads-prologue-the-first-day-with-blanks-2026-12-21">Myriad's prologue: the first day, with blanks (2026-12-21)<a class="headerlink" href="#myriads-prologue-the-first-day-with-blanks-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>GM decision: Myriad gets a solo prologue after all, replacing the memory
+handout. It plays out her creation day, about 1,000 years ago (Ilvane's
+workshop, the tall one, the <em>Lark</em> in its cradle, the first flight over
+the unpeopled isles, the landing ring, the storm), and ends a thousand
+years later with her asleep under the Stair as the beat stops, the same
+moment every other prologue ends on. The pieces she'll remember later are
+<strong>blanked out</strong>: the scene reaches them and goes to static, and Tim writes
+a numbered blank on his memory sheet. Eight blanks, each with a set
+payoff: 1 her maker's name and 2 the tall one (session 1, no card), then
+the Myriad cards: 3 the helm (session 2), 4 the keel lamp (3), 5 the dive
+(4), 6 the Archive's dock (6), 7 the storm (8), and 8 the hunt (10, whose
+card now ends "That was the hunt"). Tim plays her not remembering until
+each blank comes back. Appendix C's Myriad cards now show their blank
+numbers.</p>
+<h2 id="campaign-simulation-fixes">Campaign simulation fixes<a class="headerlink" href="#campaign-simulation-fixes" title="Permanent link">&para;</a></h2>
+<p>A simulated playthrough (main table and a loss-path stress test) found 24
+issues; all are fixed, listed in the
+<a href="../../campaign-simulation-issues-2026-12-21/#fixes-applied-2026-12-21">issues file</a>.
+The biggest changes:</p>
+<ul>
+<li><strong>Vey's clock.</strong> Each piece he holds lifts more of Highspire: three or
+  four save only the Hall and upper terraces, five or more save the
+  Lowtiers too. The founders' order holds him until "the deep light burns
+  white", which happens the night the party comes for the Hall. Piece 7
+  stays under its dome until then.</li>
+<li><strong>A piece ledger.</strong> Every lost piece now has a named taker (Watch
+  marines at Thornreach, Wake or a salvage team at Lanternfall, Red Gulls
+  in the Underside, Coyle's marines at Stormcrown). Gifts need the piece;
+  allies and levels don't.</li>
+<li><strong>Losing routes stay playable:</strong> a way past the Underside door with no
+  piece, a silent Archive, the empty-handed dinner, a broken <em>Lark</em> with
+  a repair and hard ways up, and an unbinding scene after Vey finishes.</li>
+<li><strong>Vhaerys, if the party loses,</strong> stays bound and nearly dies; the storm
+  falters, and she can still be freed later.</li>
+</ul>
+<h2 id="players-handout-update">Players' handout update<a class="headerlink" href="#players-handout-update" title="Permanent link">&para;</a></h2>
+<p>The world primer (and so the players' handout and Appendix F) gained
+three player-safe sections: <strong>peoples of the isles</strong> (who lives where, and
+which Daggerheart community each origin fits), <strong>holidays</strong> (Heartsday's
+vigil on the Long Stair and its sun-moss lanterns, Empty Bowl Night,
+Bridge Day), and a Thornreach paragraph on its peoples, the rope bridge
+and the bough-tiger rite. Both PDFs rebuilt.</p>
+<h2 id="myriads-sheet">Myriad's sheet<a class="headerlink" href="#myriads-sheet" title="Permanent link">&para;</a></h2>
+<p>Tim sent his sheet: <strong>Myriad</strong>, a faerie Loreborne Sorcerer (Primal
+Origin), Instinct +2 and Knowledge +1. Recorded in
+player characters. Her domain cards aren't
+chosen yet. The <em>Lark</em> repair in session 10 now uses Knowledge or
+Instinct, her two best traits.</p>
+<h2 id="how-common-spellcasters-are">How common spellcasters are<a class="headerlink" href="#how-common-spellcasters-are" title="Permanent link">&para;</a></h2>
+<p>Settled 2026-12-22, from the reworded players' primer: it's <strong>high-powered</strong>
+spellcasters who are uncommon, not spellcasters in general. True Maker magic
+is still almost unheard of. See <a href="../overview/#magic">overview</a>.</p>
+<h2 id="campaign-review-2026-12-24">Campaign review, 2026-12-24<a class="headerlink" href="#campaign-review-2026-12-24" title="Permanent link">&para;</a></h2>
+<p>A full read for plot holes, missing NPCs and wording that sounds like AI,
+logged as 35 suggestions in
+<a href="../../campaign-review-2026-12-24/"><code>../campaign-review-2026-12-24.md</code></a>.
+The GM approved all 35, and they were applied the same day.</p>
+<p><strong>Renamed:</strong> Sister Tamsin Reed is now <strong>Phoebe Reed</strong>, Lashmaster Ivo Brack
+is <strong>Ivo Sturm</strong>, Netter Bram is <strong>Netter Gosse</strong>, Father Corin Hask is
+<strong>Father Benet Lowe</strong>, Corwen Dray is <strong>Piers Dray</strong>, and Brother Fennick Ashe
+is <strong>Fennick Moll</strong>. Older entries in this log keep the old names.</p>
+<p><strong>New names:</strong> Joss Perrow (the lost trapper), Emeric Coyle (the cult's
+leader, Lady Coyle's brother), Captain Dorn Rusk, Commander Pardoe, Elin Vey,
+and Ansel as the archmage's default name.</p>
+<p><strong>Story changes:</strong></p>
+<ul>
+<li>The heart was already failing. Vey chose the year it broke.</li>
+<li>There are two copies of the founders' order. Vey's notes are in the Hall's
+  copy, and the shrine's sealed one was the signal.</li>
+<li>Vey sounds out the binding from a sheet and can't read the vault's walls.</li>
+<li>Vey admits over dinner that a piece fell on Highspire.</li>
+<li>Only the Hall's inner court is smothering stone.</li>
+<li>Piece 7's dome is on a slow winch, and Vey has to leave the piece behind.</li>
+<li>The founders' torn page is in Vey's study.</li>
+<li>Sev Arrow goes down the lift with Vey in session 9.</li>
+<li>The heart hung in the shrine and was rooted in the vault.</li>
+<li>The god knows about the willing heart and won't ask it of anyone. It says so
+  in session 12.</li>
+<li>The kid's family survived and work in Hesk's kitchen.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "search.highlight", "content.tables"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.88dd0f4e.min.js"></script>
+      
+    
+  </body>
+</html>

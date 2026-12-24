@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">The Skyreach Isles — GM Reference</title>
+  <desc id="map-desc">A hand-drawn chart of floating islands above an endless cloud sea, including a side-view cross-section and secret GM annotations.</desc>
+
+  <defs>
+    <filter id="paper-wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="2" seed="19" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="soft-fog" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <pattern id="parchment-speckle" width="80" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="12" r="1" fill="#665847" opacity=".10"/><circle cx="52" cy="22" r=".8" fill="#665847" opacity=".09"/>
+      <circle cx="31" cy="61" r="1.2" fill="#f5e7c6" opacity=".18"/><path d="M64 70l8-2" stroke="#665847" opacity=".07"/>
+    </pattern>
+    <pattern id="raid-hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#9a4f49" stroke-width="3" opacity=".32"/>
+    </pattern>
+    <pattern id="bridge-planks" width="16" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 0v10M9 0v10" stroke="#5b4434" stroke-width="2"/>
+    </pattern>
+    <radialGradient id="cloud-glow">
+      <stop offset="0" stop-color="#edf0e9"/><stop offset="1" stop-color="#aebfc1"/>
+    </radialGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9aa74"/><stop offset="1" stop-color="#8f8059"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#695d50"/><stop offset="1" stop-color="#403b39"/>
+    </linearGradient>
+    <marker id="storm-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5 0 10z" fill="#56666d"/>
+    </marker>
+    <style>
+      .ink{stroke:#40392f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .thin{stroke:#554b3e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .land{fill:url(#land);stroke:#40392f;stroke-width:4;stroke-linejoin:round}
+      .rock{fill:url(#rock);stroke:#40392f;stroke-width:3;stroke-linejoin:round}
+      .contour{fill:none;stroke:#6e6249;stroke-width:2;opacity:.65}
+      .route{fill:none;stroke:#506f78;stroke-width:4;stroke-dasharray:13 11;stroke-linecap:round}
+      .route.main{stroke-width:7;stroke-dasharray:18 12}
+      .route.minor{stroke-width:3;opacity:.82}
+      .bridge{fill:none;stroke:#513f31;stroke-width:8;stroke-linecap:round}
+      .bridge-rail{fill:none;stroke:#c2a978;stroke-width:3;stroke-dasharray:4 9;stroke-linecap:round}
+      .label{font-family:Georgia,'Times New Roman',serif;fill:#302c27;paint-order:stroke;stroke:#e4d9bb;stroke-width:5;stroke-linejoin:round}
+      .place{font-size:23px;font-weight:bold;letter-spacing:.5px}
+      .small{font-size:16px;font-style:italic}
+      .tiny{font-size:13px}
+      .feature{font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#3b342c;paint-order:stroke;stroke:#d9ceae;stroke-width:4}
+      .alt{font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:bold;fill:#f0e4c6;stroke:#4a4136;stroke-width:2;paint-order:stroke}
+      .maker{fill:none;stroke:#5b6e73;stroke-width:3}
+      .tree{fill:#52634a;stroke:#394233;stroke-width:2}
+      .building{fill:#d3c397;stroke:#4a4035;stroke-width:2}
+      .roof{fill:#765a45;stroke:#43382f;stroke-width:2}
+      .secret{font-family:Georgia,'Times New Roman',serif;fill:#7d2828;stroke:#f0dfbd;stroke-width:4;paint-order:stroke;font-size:15px;font-weight:bold}
+    </style>
+  </defs>
+
+  <g id="background">
+    <rect width="1600" height="1200" fill="#cbd1c4"/>
+    <rect width="1600" height="1200" fill="url(#parchment-speckle)"/>
+    <path d="M20 25Q400 10 800 25T1580 25M20 1175Q420 1190 800 1175T1580 1175M25 20Q12 300 25 600T25 1180M1575 20Q1588 300 1575 600T1575 1180" fill="none" stroke="#675b48" stroke-width="3" opacity=".7"/>
+    <path d="M34 40Q400 27 800 40T1566 40M34 1160Q420 1173 800 1160T1566 1160M40 34Q28 300 40 600T40 1166M1560 34Q1572 300 1560 600T1560 1166" fill="none" stroke="#8b795d" stroke-width="1.5" opacity=".75"/>
+    <g fill="none" stroke="#ecf0e7" stroke-width="18" opacity=".36">
+      <path d="M80 290Q260 210 445 286T800 265T1170 300T1510 250"/>
+      <path d="M60 550Q250 465 460 545T820 535T1190 540T1540 500"/>
+      <path d="M70 790Q260 710 480 770T870 765T1240 735T1530 780"/>
+    </g>
+  </g>
+
+  <g id="clouds" filter="url(#paper-wobble)" opacity=".78">
+    <g fill="url(#cloud-glow)" stroke="#91a7aa" stroke-width="2">
+      <path d="M45 135C72 99 112 108 126 133c27-29 79-14 80 24 40-8 65 19 57 47H48c-23-21-15-52-3-69z"/>
+      <path d="M520 54c20-31 69-26 82 5 25-18 62 1 57 32 39-4 54 28 42 51H493c-17-32-1-71 27-88z"/>
+      <path d="M1180 52c24-31 65-22 78 7 29-23 70-5 69 29 45-8 66 28 50 55h-225c-18-42 0-74 28-91z"/>
+      <path d="M42 705c30-34 73-20 84 12 33-26 83 0 73 39 39-3 57 24 44 50H28c-13-39-2-78 14-101z"/>
+      <path d="M1165 760c28-35 73-27 91 7 28-18 71 3 67 36 42-2 62 32 47 57h-245c-11-42 9-79 40-100z"/>
+      <path d="M720 874c28-35 74-26 89 5 35-22 75 5 66 40 41-2 61 28 47 54H676c-12-43 11-80 44-99z"/>
+    </g>
+    <g fill="none" stroke="#f4f1df" stroke-width="5" opacity=".65">
+      <path d="M95 355q80-55 167 0t170 0M1020 334q90-54 190 0t190 0M245 882q90-50 190 0t180 0"/>
+    </g>
+  </g>
+
+  <g id="fog" filter="url(#soft-fog)" fill="#edf0e9" opacity=".60">
+    <path d="M20 80q190-90 340 10t275 20q-80 100-235 75T20 210z"/>
+    <path d="M1180 35q230 20 390 150v190q-140 60-285-35t-245-160q70-120 140-145z"/>
+    <path d="M1290 470q190-20 290 85v270q-190 45-330-80t40-275z"/>
+    <path d="M35 600q145-65 300 55t255 185q-120 90-290 45T30 800z"/>
+  </g>
+
+  <g id="red-gull-raiding-grounds">
+    <path d="M104 470Q250 330 415 355T700 610Q590 770 390 798T120 650Q70 560 104 470z" fill="#a85a55" opacity=".08" stroke="#8a403d" stroke-width="2" stroke-dasharray="10 10"/>
+    <path d="M104 470Q250 330 415 355T700 610Q590 770 390 798T120 650Q70 560 104 470z" fill="url(#raid-hatch)" opacity=".5"/>
+    <text x="210" y="520" class="label small" fill="#813c39" transform="rotate(-12 210 520)">Red Gull raiding grounds</text>
+  </g>
+
+  <g id="skyways">
+    <path class="route main" d="M742 447Q620 370 565 315"/>
+    <path class="route main" d="M809 466Q895 462 966 449"/>
+    <path class="route main" d="M778 510Q730 610 665 680"/>
+    <path class="route main" d="M819 500Q875 580 933 641"/>
+    <path class="route main" d="M694 484Q500 500 325 572"/>
+    <path class="route" d="M545 290Q424 226 270 205"/>
+    <path class="route minor" d="M565 270Q510 155 443 128"/>
+    <path class="route" d="M630 252Q710 160 785 105"/>
+    <path class="route" d="M820 105Q930 112 1045 115"/>
+    <path class="route minor" d="M1065 130Q1128 154 1164 215Q1188 263 1217 282"/>
+    <path class="route" d="M1035 456Q1230 420 1380 386"/>
+    <path class="route" d="M1000 674Q1205 660 1378 663"/>
+    <path class="route" d="M962 708Q1074 760 1145 799"/>
+    <path class="route minor" d="M914 716Q886 774 862 822"/>
+    <path class="route" d="M642 728Q520 774 420 801"/>
+    <path class="route minor" d="M392 790Q278 708 203 637"/>
+    <path class="route" d="M195 603Q161 490 145 382"/>
+    <path class="route minor" d="M167 345Q206 265 245 220"/>
+    <path class="route minor" d="M325 575Q480 630 621 692"/>
+    <path class="route minor" d="M1142 798Q1000 814 875 830"/>
+  </g>
+
+  <g id="travel-times" class="label tiny" font-style="italic" stroke="#e8ddc0" stroke-width="4">
+    <text x="507" y="469" transform="rotate(-5 507 469)">1 day</text>
+    <text x="468" y="619" transform="rotate(21 468 619)">1 day</text>
+    <text x="492" y="188" transform="rotate(61 492 188)">2 days</text>
+    <text x="701" y="178" transform="rotate(-49 701 178)">2 days</text>
+    <text x="405" y="238" transform="rotate(15 405 238)">2½ days</text>
+    <text x="187" y="279" transform="rotate(-58 187 279)">1 day</text>
+    <text x="157" y="500" transform="rotate(73 157 500)">1½ days</text>
+    <text x="292" y="724" transform="rotate(36 292 724)">1½ days</text>
+    <text x="519" y="746" transform="rotate(-18 519 746)">2 days</text>
+    <text x="886" y="94" transform="rotate(4 886 94)">1½ days</text>
+    <text x="1110" y="151" transform="rotate(29 1110 151)">1½ days</text>
+    <text x="1190" y="424" transform="rotate(-11 1190 424)">3 days</text>
+    <text x="1180" y="646" transform="rotate(-3 1180 646)">3 days</text>
+    <text x="1044" y="746" transform="rotate(25 1044 746)">2 days</text>
+    <text x="894" y="766" transform="rotate(-62 894 766)">2 days</text>
+    <text x="1001" y="829" transform="rotate(-7 1001 829)">1½ days</text>
+    <text x="820" y="340">core isles: under an hour</text>
+  </g>
+
+  <g id="bridges">
+    <g id="bridge-grand-span">
+      <path class="bridge" d="M680 420Q631 365 610 337"/>
+      <path class="bridge-rail" d="M680 416Q632 358 611 332M674 425Q625 371 603 343"/>
+    </g>
+    <g id="bridge-archive">
+      <path class="bridge" d="M838 459Q891 451 949 447"/>
+      <path class="bridge-rail" d="M838 454Q892 446 949 442M839 465Q892 457 949 452"/>
+    </g>
+    <g id="bridge-shrine-lanternfall">
+      <path class="bridge" d="M749 518Q711 585 679 646"/>
+      <path class="bridge-rail" d="M744 516Q704 582 674 644M754 521Q717 589 684 648"/>
+    </g>
+    <g id="bridge-shrine-thornreach">
+      <path class="bridge" d="M825 506Q873 568 916 620"/>
+      <path class="bridge-rail" d="M821 510Q870 571 912 624M830 502Q879 564 921 618"/>
+    </g>
+  </g>
+
+  <g id="underside-topdown">
+    <path d="M684 430Q755 374 842 425T846 532Q775 573 690 523T684 430z" fill="#584a40" opacity=".12" stroke="#4c4038" stroke-width="3" stroke-dasharray="9 7"/>
+    <path d="M618 655Q662 623 714 653T710 738Q660 765 612 728T618 655z" fill="#584a40" opacity=".14" stroke="#4c4038" stroke-width="3" stroke-dasharray="9 7"/>
+    <g fill="none" stroke="#665143" stroke-width="3" stroke-dasharray="5 5">
+      <ellipse cx="772" cy="535" rx="36" ry="15"/><ellipse cx="664" cy="746" rx="32" ry="13"/>
+    </g>
+    <text x="726" y="584" class="feature" text-anchor="end">Hearthropes</text>
+    <text x="524" y="770" class="feature">Low Lantern</text>
+  </g>
+
+  <g id="islands" filter="url(#paper-wobble)">
+    <g id="island-shrine">
+      <path class="rock" d="M684 444L700 526l25 31 17-18 18 47 18-42 24 24 12-45 26-28 2-60z"/>
+      <path class="land" d="M690 419q50-37 102-25 58 8 67 54 5 45-39 70-54 27-111-2-38-22-34-59 1-20 15-38z"/>
+      <path class="contour" d="M705 440q47-27 94-13 35 9 40 35M711 488q55 27 106 1"/>
+      <g id="shrine-town">
+        <path d="M704 467q27-20 67-4t58 27" fill="none" stroke="#6c5947" stroke-width="10" opacity=".4"/>
+        <g class="building"><rect x="706" y="454" width="13" height="10"/><rect x="725" y="471" width="15" height="11"/><rect x="750" y="448" width="13" height="12"/><rect x="775" y="475" width="15" height="10"/><rect x="800" y="458" width="14" height="11"/><rect x="816" y="485" width="12" height="10"/></g>
+        <g id="mother-hesks-inn"><rect x="733" y="488" width="25" height="16" class="building"/><path d="M730 489l16-11 15 11z" class="roof"/><circle cx="751" cy="497" r="2" fill="#e6b35d"/></g>
+      </g>
+      <g id="hearts-shrine">
+        <path d="M781 463q-13-18-3-34t25-4q15-13 27 3t-1 35l-24 21z" fill="#ccb978" stroke="#493e33" stroke-width="3"/>
+        <path d="M753 482q10-5 17-14t13-27M759 489q13-5 20-14t12-29" fill="none" stroke="#eee0b9" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g id="island-highspire">
+      <path class="rock" d="M530 260l18 83 20 25 14-35 20 47 16-42 23 18 11-83z"/>
+      <path class="land" d="M522 246q37-50 88-37 55 13 69 65 7 39-32 69-53 31-101-1-40-27-37-62 1-18 13-34z"/>
+      <path class="contour" d="M541 267q41-31 89-12 20 8 28 28M535 304q52-25 111 9"/>
+      <g id="highspire-upper-terraces" fill="none" stroke="#675844" stroke-width="4">
+        <path d="M548 268q44-30 94-5M544 285q52-27 108-1M548 307q48-21 95 3"/>
+      </g>
+      <g id="wardens-hall"><rect x="578" y="239" width="35" height="24" class="building"/><path d="M574 240l22-15 22 15z" class="roof"/><path d="M596 224v-15" class="thin"/><path d="M596 209l15 5-15 5z" fill="#6d4b3d"/></g>
+      <g id="noble-manors" class="building"><rect x="624" y="264" width="20" height="15"/><rect x="559" y="272" width="19" height="14"/></g>
+      <g id="private-skydocks" fill="none" stroke="#554635" stroke-width="4"><path d="M648 291l30-7M647 300l32 2"/><circle cx="681" cy="284" r="4" fill="#88704d"/></g>
+      <g id="lowtiers" class="building"><rect x="548" y="315" width="15" height="10"/><rect x="566" y="321" width="13" height="9"/><rect x="585" y="327" width="14" height="10"/><rect x="605" y="322" width="15" height="10"/><rect x="627" y="316" width="13" height="9"/></g>
+    </g>
+
+    <g id="island-glass-archive">
+      <path class="rock" d="M951 430l12 52 16 22 13-24 15 30 13-35 16-45z"/>
+      <path class="land" d="M951 418q28-29 62-18 38 11 39 42 0 34-35 50-41 13-67-13-24-27 1-61z"/>
+      <g id="maker-observatory">
+        <circle cx="1003" cy="440" r="24" fill="#9ab6b6" fill-opacity=".55" stroke="#5c625e" stroke-width="4"/>
+        <path d="M981 440h44M1003 416v48M988 423l30 34M1018 423l-30 34" class="maker"/>
+        <circle cx="1003" cy="440" r="8" fill="#b38b55" stroke="#5d4b37" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g id="island-lanternfall">
+      <path class="rock" d="M608 664l13 67 17 42 13-29 18 53 16-55 17 24 20-87z"/>
+      <path class="land" d="M603 650q32-35 75-25 45 9 59 45 11 43-29 70-49 27-91-2-38-25-35-53 2-20 21-35z"/>
+      <path class="contour" d="M612 675q45-29 96 2M606 708q51-19 103 8"/>
+      <g id="lanternfall-mines">
+        <path d="M616 682q10-19 23 0v15h-23zM691 661q12-20 25 1v15h-25zM672 713q11-20 24 0v15h-24z" fill="#373737" stroke="#4b4036" stroke-width="3"/>
+        <g fill="#e4c35e" stroke="#846b36" stroke-width="2"><circle cx="638" cy="711" r="6"/><circle cx="704" cy="695" r="5"/><circle cx="657" cy="668" r="4"/><circle cx="716" cy="718" r="4"/></g>
+        <g fill="none" stroke="#e1c66e" stroke-width="3" opacity=".65"><circle cx="638" cy="711" r="12"/><circle cx="704" cy="695" r="10"/></g>
+      </g>
+      <g id="red-gull-cove-lanternfall"><path d="M608 724q14-13 28 0" fill="none" stroke="#7f3736" stroke-width="4"/><path d="M620 716l8 8-8 8" fill="none" stroke="#7f3736" stroke-width="3"/></g>
+    </g>
+
+    <g id="island-thornreach">
+      <path class="rock" d="M916 628l18 100 18 39 14-45 24 55 17-63 22 25 7-97z"/>
+      <path class="land" d="M911 621q52-27 102 6 42 31 23 78-20 47-77 43-59-5-75-47-13-42 27-80z"/>
+      <g id="thornreach-central-trunk">
+        <path d="M960 728q-4-38 5-65t-2-57M949 680q-31-15-43-36M966 651q29-12 52-29M960 701q30 12 55 4" fill="none" stroke="#544333" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="962" cy="666" r="18" fill="#66513b" stroke="#41372f" stroke-width="3"/>
+      </g>
+      <g id="sideways-jungle" class="tree">
+        <circle cx="925" cy="649" r="16"/><circle cx="906" cy="670" r="13"/><circle cx="928" cy="698" r="18"/><circle cx="945" cy="625" r="15"/><circle cx="991" cy="632" r="17"/><circle cx="1015" cy="652" r="14"/><circle cx="1001" cy="687" r="18"/><circle cx="982" cy="716" r="16"/><circle cx="946" cy="716" r="13"/>
+      </g>
+    </g>
+
+    <g id="island-stormcrown">
+      <path class="rock" d="M1203 200l31 130 24 42 18-49 26 65 19-75 30-18 6-82z"/>
+      <path class="land" d="M1208 194q44-80 94-95 47 27 74 112 8 61-43 105-69 42-126-11-38-46 1-111z"/>
+      <path d="M1248 245l54-131 43 137-42-27z" fill="#756d60" stroke="#413c35" stroke-width="4"/>
+      <path d="M1283 163l19-49 16 51z" fill="#d8d5c8" opacity=".8"/>
+      <g id="stormcrown-villages" class="building"><rect x="1224" y="272" width="17" height="11"/><rect x="1247" y="289" width="16" height="11"/><rect x="1331" y="278" width="16" height="11"/></g>
+      <g id="storm-bird-nests" fill="none" stroke="#3d3730" stroke-width="3"><path d="M1348 220q12-12 24 0M1353 228q10-9 20 0M1220 224q11-12 22 0"/><path d="M1355 206q8-8 16 0M1351 206q-8-8-16 0"/></g>
+      <g id="permanent-storm" fill="none" stroke="#56666d" opacity=".85">
+        <path d="M1224 113A118 88 0 1 1 1209 237" stroke-width="5" marker-end="url(#storm-arrow)"/>
+        <path d="M1240 121A104 72 0 1 1 1226 231" stroke-width="3.5" marker-end="url(#storm-arrow)"/>
+        <path d="M1248 133A90 58 0 1 1 1236 221" stroke-width="2.5" marker-end="url(#storm-arrow)"/>
+      </g>
+      <g stroke="#d7c56c" stroke-width="4" fill="none"><path d="M1394 180l-13 22 13-2-16 27M1261 213l-14 23 13-2-16 27"/></g>
+    </g>
+
+    <g id="outer-isles">
+      <g id="island-drift"><path class="rock" d="M215 190l13 54 18 28 15-37 18-40z"/><path class="land" d="M211 177q35-30 70-2 25 26-4 55-39 25-69-5-17-20 3-48z"/><path d="M230 201q20-18 39 2" class="contour"/></g>
+      <g id="island-bell"><path class="rock" d="M397 110l10 48 16 25 14-30 15-39z"/><path class="land" d="M392 99q30-24 64 1 19 26-8 47-38 18-63-8-13-20 7-40z"/><circle cx="421" cy="120" r="8" fill="none" stroke="#52483b" stroke-width="3"/><path d="M421 128v10" class="thin"/></g>
+      <g id="island-crook"><path class="rock" d="M760 81l12 48 18 21 12-25 18-37z"/><path class="land" d="M754 72q35-25 68 4 16 27-13 47-36 17-61-9-12-21 6-42z"/><path d="M775 92q17-18 31 0-9 1-13 12" class="thin" fill="none"/></g>
+      <g id="island-nettle"><path class="rock" d="M1034 94l11 49 18 24 14-31 17-36z"/><path class="land" d="M1028 84q37-26 70 5 15 29-17 48-37 15-60-13-11-20 7-40z"/><g class="tree"><circle cx="1051" cy="107" r="8"/><circle cx="1074" cy="105" r="9"/></g></g>
+      <g id="island-rook"><path class="rock" d="M1381 357l10 49 19 27 14-33 17-36z"/><path class="land" d="M1375 347q34-28 70 1 18 28-12 49-40 20-65-8-13-20 7-42z"/><path d="M1397 370q10-16 22 0m-18-8l-8-9m22 9l9-9" class="thin" fill="none"/></g>
+      <g id="island-pike"><path class="rock" d="M1360 637l10 49 18 24 14-29 18-39z"/><path class="land" d="M1354 627q35-27 70 2 18 27-12 49-40 19-66-9-11-21 8-42z"/><path d="M1376 649l31-7-17 17z" fill="#727d6c" stroke="#484337" stroke-width="2"/></g>
+      <g id="island-moor"><path class="rock" d="M1125 788l12 52 18 28 14-34 18-40z"/><path class="land" d="M1118 777q39-29 76 2 18 31-15 53-43 18-69-12-13-23 8-43z"/><path d="M1135 803q22-17 43 0" class="contour"/></g>
+      <g id="island-tern"><path class="rock" d="M825 809l11 50 17 24 14-29 18-39z"/><path class="land" d="M818 799q37-27 72 2 18 29-13 51-41 18-67-10-12-22 8-43z"/><path d="M840 825q8-8 16 0m0 0q8-8 16 0" fill="none" class="thin"/></g>
+      <g id="island-bramble"><path class="rock" d="M366 773l11 50 18 27 14-34 18-38z"/><path class="land" d="M359 762q39-27 75 4 17 30-16 51-42 18-68-12-12-22 9-43z"/><path d="M379 782l27 18m-22 1l20-22" class="thin" fill="none"/></g>
+      <g id="island-gull"><path class="rock" d="M161 594l10 51 18 27 14-34 18-39z"/><path class="land" d="M155 584q37-27 73 3 17 29-15 51-42 18-68-11-12-22 10-43z"/><path d="M178 608q8-8 16 0m0 0q8-8 16 0" fill="none" class="thin"/></g>
+      <g id="island-salt"><path class="rock" d="M116 337l11 49 18 24 14-29 18-38z"/><path class="land" d="M110 327q37-27 72 2 18 29-13 51-42 17-67-11-12-21 8-42z"/><path d="M132 352l27-4m-21 12l25-4" class="thin"/></g>
+      <g id="island-fallow"><path class="rock" d="M286 557l11 49 18 25 14-30 18-38z"/><path class="land" d="M280 547q37-28 72 2 18 29-13 51-42 17-68-11-11-22 9-42z"/><path d="M301 571q16-10 30 0M304 581q15-10 29 0" class="contour"/></g>
+    </g>
+    <g id="minor-skerries">
+      <g id="island-skerry-west"><path class="rock" d="M458 425l9 29 9-16 8 19 8-31z"/><path class="land" d="M454 420q20-18 41 1-5 25-30 21-17-3-11-22z"/></g>
+      <g id="island-skerry-southwest"><path class="rock" d="M487 643l8 28 9-14 8 18 8-29z"/><path class="land" d="M483 638q20-17 40 2-5 23-29 20-17-4-11-22z"/></g>
+      <g id="island-skerry-north"><path class="rock" d="M857 245l8 28 9-15 9 18 8-29z"/><path class="land" d="M853 240q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+      <g id="island-skerry-northeast"><path class="rock" d="M1087 333l8 28 9-15 8 18 9-29z"/><path class="land" d="M1083 328q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+      <g id="island-skerry-east"><path class="rock" d="M1108 563l8 28 9-14 8 18 9-29z"/><path class="land" d="M1104 558q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+      <g id="island-skerry-south"><path class="rock" d="M748 754l8 28 9-15 8 18 9-29z"/><path class="land" d="M744 749q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+      <g id="island-skerry-far-west"><path class="rock" d="M239 443l8 28 9-14 8 18 9-29z"/><path class="land" d="M235 438q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+      <g id="island-skerry-far-east"><path class="rock" d="M1218 513l8 28 9-15 8 18 9-29z"/><path class="land" d="M1214 508q20-17 41 2-6 23-30 20-17-4-11-22z"/></g>
+    </g>
+  </g>
+
+  <g id="maker-ruins" fill="#ad8b52" stroke="#4f5551" stroke-width="2">
+    <circle cx="697" cy="475" r="5"/><circle cx="655" cy="320" r="5"/><circle cx="1028" cy="465" r="5"/>
+    <circle cx="716" cy="683" r="5"/><circle cx="1025" cy="720" r="5"/><circle cx="1220" cy="300" r="5"/>
+    <circle cx="274" cy="218" r="4"/><circle cx="447" cy="133" r="4"/><circle cx="811" cy="111" r="4"/>
+    <circle cx="1090" cy="120" r="4"/><circle cx="1435" cy="380" r="4"/><circle cx="1410" cy="665" r="4"/>
+    <circle cx="1180" cy="815" r="4"/><circle cx="880" cy="840" r="4"/><circle cx="425" cy="800" r="4"/>
+    <circle cx="215" cy="620" r="4"/><circle cx="170" cy="365" r="4"/><circle cx="345" cy="580" r="4"/>
+    <circle cx="474" cy="432" r="3"/><circle cx="503" cy="650" r="3"/><circle cx="873" cy="252" r="3"/>
+    <circle cx="1103" cy="340" r="3"/><circle cx="1124" cy="570" r="3"/><circle cx="764" cy="761" r="3"/>
+    <circle cx="255" cy="450" r="3"/><circle cx="1234" cy="520" r="3"/>
+  </g>
+
+  <g id="warden-beacons" stroke="#4a4136" stroke-linejoin="round">
+    <g transform="translate(462 413)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(491 631)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(860 233)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(1090 321)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(1111 551)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(751 742)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(242 431)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+    <g transform="translate(1221 501)"><path d="M0 16h9L7 5H2z" fill="#8f8059" stroke-width="1.5"/><path d="M4.5 5C0 1 4-3 5-6c5 5 4 9-.5 11z" fill="#e6b35d" stroke="#ad8b52"/><circle cx="4.5" cy="1" r="6" fill="#e6b35d" opacity=".18" stroke="none"/></g>
+  </g>
+
+  <g id="hidden-coves" stroke="#7f3736" fill="none">
+    <g id="red-gull-cove-fallow"><path d="M287 589q14-12 28 0" stroke-width="4"/><path d="M298 581l8 8-8 8" stroke-width="3"/></g>
+    <g id="red-gull-cove-bramble"><path d="M414 804q13-12 26 0" stroke-width="4"/><path d="M425 796l8 8-8 8" stroke-width="3"/></g>
+  </g>
+
+  <g id="labels">
+    <text x="765" y="365" class="label place" text-anchor="middle">The Shrine Isle</text><text x="765" y="386" class="label small" text-anchor="middle">◆ MID · holy crossroads</text>
+    <text x="711" y="509" class="feature">Mother Hesk’s</text><text x="800" y="407" class="feature">Heart’s shrine</text><text x="707" y="531" class="feature">pilgrim town</text>
+    <text x="585" y="185" class="label place" text-anchor="middle">Highspire</text><text x="585" y="205" class="label small" text-anchor="middle">◆ HIGHEST</text><text x="512" y="335" class="feature">The Lowtiers</text><text x="615" y="229" class="feature">Warden’s Hall</text>
+    <text x="1004" y="376" class="label place" text-anchor="middle">The Glass Archive</text><text x="1004" y="395" class="label small" text-anchor="middle">◆ MID · holy ground</text>
+    <text x="652" y="611" class="label place" text-anchor="middle">Lanternfall</text><text x="652" y="630" class="label small" text-anchor="middle">◆ LOW</text>
+    <text x="969" y="589" class="label place" text-anchor="middle">Thornreach</text><text x="969" y="608" class="label small" text-anchor="middle">◆ MID · sideways wild</text>
+    <text x="1300" y="64" class="label place" text-anchor="middle">Stormcrown</text><text x="1300" y="84" class="label small" text-anchor="middle">◆ HIGH · keep clear</text>
+    <text x="232" y="157" class="label small" text-anchor="middle">Drift · LOW</text><text x="422" y="81" class="label small" text-anchor="middle">Bell · MID</text>
+    <text x="786" y="56" class="label small" text-anchor="middle">Crook · MID</text><text x="1063" y="70" class="label small" text-anchor="middle">Nettle · LOW</text>
+    <text x="1430" y="332" class="label small" text-anchor="middle">Rook · MID</text><text x="1433" y="620" class="label small" text-anchor="middle">Pike · LOW</text>
+    <text x="1155" y="758" class="label small" text-anchor="middle">Moor · LOW</text><text x="853" y="785" class="label small" text-anchor="middle">Tern · MID</text>
+    <text x="396" y="747" class="label small" text-anchor="middle">Bramble · LOW</text><text x="192" y="570" class="label small" text-anchor="middle">Gull · LOW</text>
+    <text x="146" y="313" class="label small" text-anchor="middle">Salt · MID</text><text x="317" y="535" class="label small" text-anchor="middle">Fallow · LOW</text>
+    <text x="594" y="400" class="feature" transform="rotate(-49 594 400)">Grand Pilgrim Bridge</text>
+    <text x="704" y="404" class="feature">Long Stair</text>
+    <text x="126" y="672" class="label tiny" fill="#7f3736">Red Gull cove</text><text x="348" y="842" class="label tiny" fill="#7f3736">Red Gull cove</text><text x="604" y="812" class="label tiny" fill="#7f3736">Red Gull cove</text>
+  </g>
+
+  <g id="compass" transform="translate(1480 500)">
+    <circle r="65" fill="#d9cfb2" fill-opacity=".5" stroke="#564b3d" stroke-width="3"/>
+    <path d="M0-58L12-12 0 0-12-12zM58 0L12 12 0 0 12-12zM0 58L-12 12 0 0 12 12zM-58 0L-12-12 0 0-12 12z" fill="#6d604d" stroke="#453d33" stroke-width="2"/>
+    <path d="M0-58L0 0-12-12zM58 0L0 0 12 12zM0 58L0 0 12 12zM-58 0L0 0-12-12z" fill="#eee1bf"/>
+    <text x="0" y="-73" class="label place" text-anchor="middle">N</text>
+  </g>
+
+  <g id="map-note" transform="translate(72 982)">
+    <text x="0" y="0" class="label small">Not to scale. Times are by cargo skiff in fair weather;</text>
+    <text x="0" y="23" class="label small">airships take about half as long.</text>
+  </g>
+
+  <g id="legend" transform="translate(70 1062)">
+    <rect x="0" y="0" width="650" height="96" rx="8" fill="#ded4b7" fill-opacity=".65" stroke="#665846" stroke-width="2"/>
+    <path class="route main" d="M16 24h50"/><text x="76" y="29" class="label tiny">main skyway</text>
+    <path class="route minor" d="M170 24h50"/><text x="230" y="29" class="label tiny">minor skyway</text>
+    <path class="bridge" d="M326 24h45"/><text x="381" y="29" class="label tiny">rope bridge</text>
+    <g transform="translate(497 8)" stroke="#4a4136" stroke-linejoin="round"><path d="M0 22h10L8 9H2z" fill="#8f8059" stroke-width="1.5"/><path d="M5 9C1 5 4 1 6-2c5 5 4 9-1 11z" fill="#e6b35d" stroke="#ad8b52"/></g><text x="519" y="29" class="label tiny">Warden beacon</text>
+    <ellipse cx="45" cy="58" rx="29" ry="11" fill="none" stroke="#4c4038" stroke-width="3" stroke-dasharray="8 6"/><text x="82" y="63" class="label tiny">Underside settlement</text>
+    <path d="M269 58q14-12 28 0M280 50l8 8-8 8" fill="none" stroke="#7f3736" stroke-width="3"/><text x="307" y="63" class="label tiny">Red Gull cove</text>
+    <rect x="469" y="48" width="42" height="21" fill="url(#raid-hatch)"/><text x="520" y="63" class="label tiny">raiding ground</text>
+    <text x="634" y="87" class="label tiny" text-anchor="end" font-style="italic" opacity=".8">Last edited 16 November 2026</text>
+  </g>
+
+  <g id="far-grey">
+  <text x="52" y="640" class="label tiny" font-style="italic" opacity=".85" text-anchor="middle" transform="rotate(-90 52 640)">the Far Grey · open cloud to the horizon</text>
+  </g>
+  <g id="cross-section" transform="translate(1060 875)">
+    <rect x="0" y="0" width="465" height="292" rx="12" fill="#bdc7bf" fill-opacity=".88" stroke="#5b5042" stroke-width="3"/>
+    <text x="18" y="28" class="label place">The Isles in Profile</text>
+    <g stroke="#83989a" stroke-width="2" stroke-dasharray="7 7" opacity=".8"><path d="M18 70h429"/><path d="M18 130h429"/><path d="M18 190h429"/></g>
+    <text x="300" y="64" class="label tiny">HIGH  2–3,000 ft</text><text x="310" y="124" class="label tiny">MID  ~1,000 ft</text><text x="20" y="184" class="label tiny">LOW  above cloud sea</text>
+    <g id="profile-islands">
+      <g transform="translate(85 48)"><path d="M0 20q35-25 70 0-30 21-70 0z" class="land"/><path d="M7 25l19 58 12-32 14 39 11-66z" class="rock"/><text x="35" y="-2" class="label tiny" text-anchor="middle">Highspire</text></g>
+      <g transform="translate(205 100)"><path d="M0 20q43-26 86 0-40 23-86 0z" class="land"/><path d="M8 25l20 80 15-40 18 52 17-92z" class="rock"/><text x="43" y="-2" class="label tiny" text-anchor="middle">Shrine</text></g>
+      <g transform="translate(350 157)"><path d="M0 20q35-24 70 0-32 22-70 0z" class="land"/><path d="M7 25l17 58 13-30 16 40 10-69z" class="rock"/><text x="35" y="-2" class="label tiny" text-anchor="middle">Lanternfall</text></g>
+    </g>
+    <g id="profile-grand-pilgrim-bridge" fill="none" stroke="#66513b" stroke-width="2">
+      <path d="M155 68l15 7-9 8 17 7-9 8 17 7-9 8 18 7 10 0"/>
+    </g>
+    <g id="profile-underside" stroke="#4b4037" fill="none">
+      <path d="M238 183q-25 30-16 67M258 183q18 26 10 69M370 224q-12 22-5 45M404 224q15 22 8 46" stroke-width="4"/>
+      <path d="M203 217q45-26 90 0v37q-45 25-90 0zM351 242q35-25 70 0v30q-35 18-70 0z" stroke-width="2" stroke-dasharray="7 5" fill="#6d594b" fill-opacity=".18"/>
+      <path d="M214 236h69M360 257h52" stroke="#b79a6b" stroke-width="3" stroke-dasharray="4 5"/>
+      <text x="248" y="229" class="label tiny" text-anchor="middle" stroke="none">Hearthropes</text>
+      <text x="386" y="253" class="label tiny" text-anchor="middle" stroke="none">Low Lantern</text>
+      <text x="18" y="280" class="label small">The Underside — roots, caves &amp; rope towns</text>
+    </g>
+  </g>
+
+  <g id="title-cartouche" transform="translate(70 866)">
+    <path d="M0 0q180-24 360 0l-18 78Q180 94 18 78z" fill="#dfd2ae" fill-opacity=".88" stroke="#5b4d3c" stroke-width="3"/>
+    <text x="180" y="37" class="label" font-size="36" font-weight="bold" text-anchor="middle">The Skyreach Isles</text>
+    <text x="180" y="64" class="label small" text-anchor="middle">GM reference chart · not to scale</text>
+  </g>
+
+  <g id="gm-only">
+    <g id="maker-library-secret">
+      <path d="M788 469v44h35v-44" fill="#7d2828" fill-opacity=".16" stroke="#7d2828" stroke-width="3" stroke-dasharray="6 4"/>
+      <text x="830" y="512" class="secret">sealed Maker library</text>
+    </g>
+    <g id="cellar-dock-secret">
+      <path d="M694 538v15m-7-6q7 10 14 0m-11-5h8" fill="none" stroke="#7d2828" stroke-width="3" stroke-linecap="round"/>
+      <text x="684" y="556" class="secret" text-anchor="end">cellar dock (the Lark)</text>
+    </g>
+    <g id="heart-piece-sites">
+      <circle cx="812" cy="470" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="812" y="475" class="secret" text-anchor="middle" stroke-width="0">1</text>
+      <circle cx="962" cy="666" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="962" y="671" class="secret" text-anchor="middle" stroke-width="0">2</text><text x="985" y="739" class="secret">giant tree</text>
+      <circle cx="681" cy="721" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="681" y="726" class="secret" text-anchor="middle" stroke-width="0">3</text><text x="698" y="747" class="secret">the conduit</text>
+      <circle cx="775" cy="552" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="775" y="557" class="secret" text-anchor="middle" stroke-width="0">4</text><text x="799" y="562" class="secret">cult’s ruin</text>
+      <circle cx="1003" cy="440" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="1003" y="445" class="secret" text-anchor="middle" stroke-width="0">5</text><text x="983" y="474" class="secret" text-anchor="end">lens chamber</text>
+      <circle cx="1302" cy="128" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="1302" y="133" class="secret" text-anchor="middle" stroke-width="0">6</text><text x="1330" y="160" class="secret">Vhaerys’s lair</text>
+      <circle cx="596" cy="246" r="13" fill="#f0dfbd" stroke="#8a2929" stroke-width="4"/><text x="596" y="251" class="secret" text-anchor="middle" stroke-width="0">7</text><text x="616" y="266" class="secret">under the court</text>
+    </g>
+    <g id="smothered-sites-secret" fill="none" stroke="#7d2828" stroke-width="2.5" stroke-dasharray="4 3">
+      <circle cx="775" cy="552" r="19"/><circle cx="1003" cy="440" r="19"/><circle cx="596" cy="246" r="19"/>
+    </g>
+    <g id="thornreach-bridge-cut-secret">
+      <path d="M868 556l12 8m0-8l-12 8" stroke="#7d2828" stroke-width="3" stroke-linecap="round"/>
+      <text x="888" y="548" class="secret">cut, night 1</text>
+    </g>
+    <g id="the-ladder-secret">
+      <path d="M1262 272q14-40 4-70t30-60" fill="none" stroke="#7d2828" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <text x="1370" y="252" class="secret">the Ladder</text>
+    </g>
+    <g id="sealed-vault-secret" transform="translate(1060 875)">
+      <path d="M302 258v-25q0-12 12-12h16q12 0 12 12v25z" fill="#7d2828" fill-opacity=".18" stroke="#7d2828" stroke-width="3" stroke-dasharray="6 4"/>
+      <circle cx="322" cy="241" r="6" fill="none" stroke="#7d2828" stroke-width="2"/>
+      <path d="M298 262q-8-38 8-46M346 262q8-38-8-46" fill="none" stroke="#7d2828" stroke-width="2.5"/>
+      <text x="18" y="253" class="secret">vault · in the god’s hand</text>
+      <path d="M122 140L300 236" stroke="#7d2828" stroke-width="2" stroke-dasharray="3 4"/>
+      <text x="150" y="214" class="secret" font-size="13">Maker lift</text>
+      <path d="M188 248l114-5" stroke="#7d2828" stroke-width="2"/>
+      <path d="M270 168l44 53" stroke="#7d2828" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <g id="gm-key" transform="translate(750 1062)">
+      <rect x="0" y="0" width="280" height="90" rx="8" fill="#ead8b7" stroke="#7d2828" stroke-width="2"/>
+      <text x="14" y="23" class="secret">GM ONLY · Heart-piece sites ①–⑦</text>
+      <text x="14" y="45" class="label tiny">Library · tree · conduit · cult’s ruin</text>
+      <text x="14" y="63" class="label tiny">Lens chamber · Vhaerys · Warden’s Hall</text>
+      <text x="14" y="81" class="label tiny">Dashed ring: hidden from the compass</text>
+    </g>
+  </g>
+</svg>

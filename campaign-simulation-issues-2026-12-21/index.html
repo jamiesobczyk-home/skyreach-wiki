@@ -1,0 +1,3257 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="GM wiki for a Daggerheart campaign in the Skyreach Isles">
+      
+      
+      
+      
+        <link rel="prev" href="../campaign-review-2026-12-24/">
+      
+      
+        <link rel="next" href="../campaign-simulation-log-2026-12-21/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.49">
+    
+    
+      
+        <title>The Sunless Sky — campaign simulation issues and proposed fixes - The Sunless Sky</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.6f8fc17f.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#the-sunless-sky-campaign-simulation-issues-and-proposed-fixes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="The Sunless Sky" class="md-header__button md-logo" aria-label="The Sunless Sky" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The Sunless Sky
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The Sunless Sky — campaign simulation issues and proposed fixes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="brown" data-md-color-accent="amber"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="The Sunless Sky" class="md-nav__button md-logo" aria-label="The Sunless Sky" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    The Sunless Sky
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../campaign/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-primer/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Skyreach Isles: World Primer
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../world-bible/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    World bible
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            World bible
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/development-log/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Development log
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/food/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Food
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/open-questions/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Open questions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/overview/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Overview
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/people/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    People
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples-and-ancestries/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Peoples and ancestries
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/storm-birds/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Storm-birds
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/travel/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Travel
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/water/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Water
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/wildlife/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Wildlife
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_13" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../world-bible/factions/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Factions
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_13" id="__nav_4_13_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_13">
+            <span class="md-nav__icon md-icon"></span>
+            Factions
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/archivists/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Archivists
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/church-of-the-heart/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Church of the Heart
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/miners-compact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Lanternfall Miners' Compact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/red-gull-crews/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Red Gull crews
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/ruin-runners/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Ruin-runners
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/factions/wardens-of-highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Wardens of Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_14" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../world-bible/islands/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Islands
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_14" id="__nav_4_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_14">
+            <span class="md-nav__icon md-icon"></span>
+            Islands
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/outer-isles/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The outer isles
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/shrine-isle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Shrine Isle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/the-knot/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Knot
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/thornreach/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Thornreach
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/islands/underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_15" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../world-bible/npcs/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Npcs
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_15" id="__nav_4_15_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_15">
+            <span class="md-nav__icon md-icon"></span>
+            Npcs
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/outer-isles/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the outer isles
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/shrine-isle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Shrine Isle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/the-knot/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Knot
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/thornreach/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: Thornreach
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/npcs/underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    NPCs: the Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_16" id="__nav_4_16_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Peoples
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_16">
+            <span class="md-nav__icon md-icon"></span>
+            Peoples
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples/clanks/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Clanks
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples/elves/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Elves
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples/faeries/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Faeries
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples/halflings/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Halflings
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/peoples/infernis/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Infernis
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_17" id="__nav_4_17_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Wildlife
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_17">
+            <span class="md-nav__icon md-icon"></span>
+            Wildlife
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/wildlife/cloud-sea/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The cloud sea
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/wildlife/farms-and-towns/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Farms and towns
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/wildlife/thornreach-jungle/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Thornreach jungle
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../world-bible/wildlife/tunnels-and-underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The tunnels and the Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Sessions
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Sessions
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-00-session-zero/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session Zero: agenda
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-01-the-long-night/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 1: The Long Night
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-02-the-lark/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 2: The Lark
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-03-lanternfall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 3: Lanternfall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-04-the-underside/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 4: The Underside
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-05-highspire/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 5: Highspire
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-06-the-glass-archive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 6: The Glass Archive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-07-the-race-for-stormcrown/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 7: The Race for Stormcrown
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-08-vhaerys/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 8: Vhaerys
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-09-the-warden-s-hall/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 9: The Warden's Hall
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-10-the-dive/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 10: The Dive
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-11-the-vault/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 11: The Vault
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/session-12-the-choice/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Session 12: The Choice
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_14" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../sessions/prologues/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Prologues
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5_14" id="__nav_5_14_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_14">
+            <span class="md-nav__icon md-icon"></span>
+            Prologues
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/prologues/mark/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Mark's prologues
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/prologues/pat/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Pat's prologue: the falcon chooses
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/prologues/scott/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Scott's prologue: the lamp
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sessions/prologues/tim/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Tim's prologues
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../maps/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Maps
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            Maps
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../maps/encounters/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Encounters
+  </span>
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            Encounters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../module/" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Module
+  </span>
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Module
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../playtest-log/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Playtest log
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../module-review-2026-12-20/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — module reconciliation notes
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../campaign-review-2026-12-24/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky: campaign review, 2026-12-24
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — campaign simulation issues and proposed fixes
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — campaign simulation issues and proposed fixes
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#highest-priority-issues-from-the-loss-path-stress-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      Highest-priority issues from the loss-path stress test
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Highest-priority issues from the loss-path stress test">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stress-test-result" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stress-test result
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#primary-table-issues-encountered-during-the-full-playthrough" class="md-nav__link">
+    <span class="md-ellipsis">
+      Primary table — issues encountered during the full playthrough
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Primary table — issues encountered during the full playthrough">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pt-01-inconsistent-instructions-about-myriads-prologue-ending" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-01 — Inconsistent instructions about Myriad's prologue ending
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-02-hope-generation-on-failed-action-rolls-is-ambiguous-across-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-02 — Hope generation on failed action rolls is ambiguous across references
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-03-practice-group-action-requires-a-pc-leader-despite-an-expert-npc-captain" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-03 — Practice group action requires a PC leader despite an expert NPC captain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-04-practice-teaching-objectives-can-conflict-with-encounter-termination" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-04 — Practice teaching objectives can conflict with encounter termination
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-05-tiger-restraint-combines-conflicting-progress-instructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-05 — Tiger restraint combines conflicting progress instructions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-06-dormant-myriad-may-miss-the-voice-that-unlocks-her-second-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-06 — Dormant Myriad may miss the voice that unlocks her second memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-07-limited-disclosure-does-not-control-the-subsequent-public-revelation" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-07 — Limited disclosure does not control the subsequent public revelation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-08-tied-heart-gift-preferences-lack-a-resolution-procedure" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-08 — Tied Heart-gift preferences lack a resolution procedure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-09-two-earned-ally-assets-overlap-on-a-single-enemy-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-09 — Two earned ally assets overlap on a single enemy group
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-10-dive-and-landed-lamp-operation-leave-the-socketed-shards-custody-unclear" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-10 — Dive and landed lamp operation leave the socketed shard's custody unclear
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-11-veys-failed-persuasion-branch-assumes-he-possesses-enough-fragments-to-perform-his-binding" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-11 — Vey's failed persuasion branch assumes he possesses enough fragments to perform his binding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-12-parallel-translation-changes-time-pressure-without-an-explicit-reading-rate-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-12 — Parallel translation changes time pressure without an explicit reading-rate rule
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-13-competing-willing-hearts-require-coordination-beyond-the-first-to-sit-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-13 — Competing willing hearts require coordination beyond the first-to-sit rule
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-and-recommended-fix-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verification and recommended fix order
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verification and recommended fix order">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-mechanical-cross-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      Local mechanical cross-check
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fixes-applied-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fixes applied (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../campaign-simulation-log-2026-12-21/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — simulated campaign playthrough
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../module-review-followup-2026-12-20/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    The Sunless Sky — follow-up module review
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#highest-priority-issues-from-the-loss-path-stress-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      Highest-priority issues from the loss-path stress test
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Highest-priority issues from the loss-path stress test">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stress-test-result" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stress-test result
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#primary-table-issues-encountered-during-the-full-playthrough" class="md-nav__link">
+    <span class="md-ellipsis">
+      Primary table — issues encountered during the full playthrough
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Primary table — issues encountered during the full playthrough">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pt-01-inconsistent-instructions-about-myriads-prologue-ending" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-01 — Inconsistent instructions about Myriad's prologue ending
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-02-hope-generation-on-failed-action-rolls-is-ambiguous-across-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-02 — Hope generation on failed action rolls is ambiguous across references
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-03-practice-group-action-requires-a-pc-leader-despite-an-expert-npc-captain" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-03 — Practice group action requires a PC leader despite an expert NPC captain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-04-practice-teaching-objectives-can-conflict-with-encounter-termination" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-04 — Practice teaching objectives can conflict with encounter termination
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-05-tiger-restraint-combines-conflicting-progress-instructions" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-05 — Tiger restraint combines conflicting progress instructions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-06-dormant-myriad-may-miss-the-voice-that-unlocks-her-second-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-06 — Dormant Myriad may miss the voice that unlocks her second memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-07-limited-disclosure-does-not-control-the-subsequent-public-revelation" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-07 — Limited disclosure does not control the subsequent public revelation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-08-tied-heart-gift-preferences-lack-a-resolution-procedure" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-08 — Tied Heart-gift preferences lack a resolution procedure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-09-two-earned-ally-assets-overlap-on-a-single-enemy-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-09 — Two earned ally assets overlap on a single enemy group
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-10-dive-and-landed-lamp-operation-leave-the-socketed-shards-custody-unclear" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-10 — Dive and landed lamp operation leave the socketed shard's custody unclear
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-11-veys-failed-persuasion-branch-assumes-he-possesses-enough-fragments-to-perform-his-binding" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-11 — Vey's failed persuasion branch assumes he possesses enough fragments to perform his binding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-12-parallel-translation-changes-time-pressure-without-an-explicit-reading-rate-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-12 — Parallel translation changes time pressure without an explicit reading-rate rule
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pt-13-competing-willing-hearts-require-coordination-beyond-the-first-to-sit-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      PT-13 — Competing willing hearts require coordination beyond the first-to-sit rule
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-and-recommended-fix-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verification and recommended fix order
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verification and recommended fix order">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#local-mechanical-cross-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      Local mechanical cross-check
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fixes-applied-2026-12-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fixes applied (2026-12-21)
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="the-sunless-sky-campaign-simulation-issues-and-proposed-fixes">The Sunless Sky — campaign simulation issues and proposed fixes<a class="headerlink" href="#the-sunless-sky-campaign-simulation-issues-and-proposed-fixes" title="Permanent link">&para;</a></h1>
+<p>GM only. Baseline revision <code>91c82b4</code>. Companion to the <a href="../campaign-simulation-log-2026-12-21/">campaign simulation log</a>. Use these identifiers to track fixes. The primary table is an independent four-player/GM agent simulation; the supplemental stress test deliberately selected failure outcomes to exercise alternate branches. Priority reflects impact on the campaign's continuity, with critical meaning the written route can stall or make a promised ending unavailable, high meaning a significant scene or state contradiction, and medium/low meaning a narrower ruling or editorial improvement. The scripted stress losses are counterfactual to the main table, and the supplemental test used conditional narrative adjudication. It did not roll dice.</p>
+<h2 id="highest-priority-issues-from-the-loss-path-stress-test">Highest-priority issues from the loss-path stress test<a class="headerlink" href="#highest-priority-issues-from-the-loss-path-stress-test" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Severity</th>
+<th>Issue</th>
+<th>Affected source and proposed correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ST-01</td>
+<td>Critical</td>
+<td>With no fragment in hand, the party cannot open the sealed inner door in the Underside. The Red Gulls also lack a fragment.</td>
+<td><a href="../sessions/session-04-the-underside/#5-the-red-gulls">Episode 4, scene 5</a>. Add an alternative opening through Maker knowledge, Harl's excavation, Hesk's knowledge or a costly mechanical bypass. Keep the piece-powered shortcut.</td>
+</tr>
+<tr>
+<td>ST-02</td>
+<td>Critical</td>
+<td>The last chance to recover pieces after Vey completes the binding has no resolution procedure. Five bound pieces, two party-held pieces, and a willing volunteer cannot be made into the full heart without reversing the binding.</td>
+<td><a href="../sessions/session-11-the-vault/">Episode 11, scene 6</a>, <a href="../sessions/session-12-the-choice/">Episode 12</a>. Add a playable deadline, methods to free the bound fragments, clear costs and failure outcome. Only offer endings whose prerequisites are met. If binding stands, Vey's ending remains valid.</td>
+</tr>
+<tr>
+<td>ST-03</td>
+<td>High</td>
+<td>In a zero- or one-piece Archive arrival, the heart cannot speak. Scripture/archmage card 5 and Selwyn are written as fallback but all surrounding mechanics and narrative assume speech.</td>
+<td><a href="../sessions/session-06-the-glass-archive/">Episode 6, scenes 2–6</a>. Count total pieces explicitly; trigger card 5 on heartbeat, define what summons demons and ends defense, alternate proof/publicity and Leo's connection. Preserve that the party lost the full interrogation.</td>
+</tr>
+<tr>
+<td>ST-04</td>
+<td>High</td>
+<td>Episode 11's final scene declares all seven pieces in the party's hands even if the binding completes and Vey retains his fragments.</td>
+<td><a href="../sessions/session-11-the-vault/">Episode 11, scene 6</a>. Split successful interruption, negotiated surrender and completed binding as distinct ledger states. Never transfer pieces implicitly.</td>
+</tr>
+<tr>
+<td>ST-05</td>
+<td>High</td>
+<td>A dive with fewer than four pieces arrives with the Lark broken. Subsequent lamp use and escape depend on it; repairs lack a procedure.</td>
+<td><a href="../sessions/session-10-the-dive/">Episode 10, scene 2</a>, <a href="../sessions/session-12-the-choice/">Episode 12, ascent</a>. Define which systems remain functional, cost/steps for emergency repairs in vault light, and alternate escape if repairs fail.</td>
+</tr>
+<tr>
+<td>ST-06</td>
+<td>High</td>
+<td>The party can sell/loss fragments in Act 1; the Thornreach defeat and Widow retreat have no explicit rival-recovery procedure, yet the campaign clock assumes Vey gets each lost piece.</td>
+<td><a href="../sessions/session-02-the-lark/">Episode 2, scenes 7–8</a>, <a href="../sessions/session-04-the-underside/">Episode 4, scenes 6–7</a>. Introduce the rival approach or show their delayed recovery. Preserve animal/captive rescue credit and level advancement independently.</td>
+</tr>
+<tr>
+<td>ST-07</td>
+<td>High</td>
+<td>Lanternfall's explicit Wake escape/loss branch is followed by unconditional light restoration and gift rewards.</td>
+<td><a href="../sessions/session-03-lanternfall/">Episode 3, scenes 6–7 and rewards</a>. Separate stopping the conduit breach from possessing piece 3; award a gift only for the held piece, keep refugee rescue and Compact alliance, and give Ninebolt's next clue either way.</td>
+</tr>
+<tr>
+<td>ST-08</td>
+<td>High</td>
+<td>Highspire's dinner offer and boarding attempt assume the PCs have pieces when they may arrive empty-handed after sales/retreats.</td>
+<td><a href="../sessions/session-05-highspire/">Episode 5, scenes 1–5</a>. Provide a reason for the dinner (Maker ship/knowledge/refugees), terms for prior sellers, and a credible boarding objective or an alternative scene.</td>
+</tr>
+<tr>
+<td>ST-09</td>
+<td>High</td>
+<td>Vey's early possession of three or more pieces makes the lesser-heart threshold attainable well before Episode 9, but the plot assumes he waits.</td>
+<td><a href="../campaign/#the-heart-pieces">Part 1, The Heart pieces</a>, <a href="../sessions/session-09-the-warden-s-hall/">Episode 9</a>, <a href="../sessions/session-11-the-vault/">Episode 11</a>. Establish a prerequisite or concrete reason he needs to remain above until the descent. Make his knowledge and time pressure consistent with the fragment ledger.</td>
+</tr>
+<tr>
+<td>ST-10</td>
+<td>Medium</td>
+<td>The Watch takes piece 6 after an unsuccessful Vhaerys battle, although the dragon is bound to guard the shard and the PCs' method of freeing her requires the archmage's knowledge.</td>
+<td><a href="../sessions/session-08-vhaerys/">Episode 8, defeat branch</a>. Explain whether the Watch can wrest the shard free from a wounded dragon without releasing her, kill her, or exploit another Maker mechanism. State her fate, storm and water consequences.</td>
+</tr>
+<tr>
+<td>ST-11</td>
+<td>Medium</td>
+<td>Lesser-heart outcome can strand the PCs below with the broken Lark and requires an ending-specific homecoming. The established ~30-person ship capacity makes evacuation of whole islands unrealistic without other transport.</td>
+<td><a href="../sessions/session-02-the-lark/">Episode 2, cellar</a>, <a href="../sessions/session-10-the-dive/">Episode 10</a>, <a href="../sessions/session-12-the-choice/">Episode 12</a>. Define the ship repair or alternate route under ST-05, then specify who can escape, refugee transport resources and sanctuary choices. Do not assume a successful trial or restored Shrine Isle after Vey wins.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="stress-test-result">Stress-test result<a class="headerlink" href="#stress-test-result" title="Permanent link">&para;</a></h3>
+<p>The independent trajectory sold piece 1, lost 2–4, arrived at the Archive with none, recovered 5, lost 6, recovered 7, dived with two, and failed to stop Vey's five-piece binding. It reached the lesser-heart ending through temporary rulings at the blocked door, silent Archive, post-binding ending and ship repair. The detailed chronology, state ledger and rulings are in the supplemental section of the <a href="../campaign-simulation-log-2026-12-21/">campaign log</a>. ST-09 and ST-10 include source observations from the stress scenario; the remaining rows describe exercised branches or consequences of the scripted state.</p>
+<h2 id="primary-table-issues-encountered-during-the-full-playthrough">Primary table — issues encountered during the full playthrough<a class="headerlink" href="#primary-table-issues-encountered-during-the-full-playthrough" title="Permanent link">&para;</a></h2>
+<p>The table completed every session and reached the willing-heart ending. These findings include actual rule or story decisions, with the two preparation findings explicitly identified. Several are minor GM guidance improvements rather than blockers. The detailed roll and decision evidence appears in the corresponding exchange in the <a href="../campaign-simulation-log-2026-12-21/">campaign log</a>.</p>
+<h3 id="pt-01-inconsistent-instructions-about-myriads-prologue-ending">PT-01 — Inconsistent instructions about Myriad's prologue ending<a class="headerlink" href="#pt-01-inconsistent-instructions-about-myriads-prologue-ending" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed during preparation. player-facing impact counterfactual. </p>
+<p>Session Zero directs the GM to tell every player that their prologue ends on the Long Stair. Myriad has a specifically authored exception in which she experiences the corresponding moment from underground. During preparation, I followed the specific exception.</p>
+<p><strong>Proposed fix</strong> — Tell players that the prologues converge during the Heartsday vigil. Specify the three surface characters' shared location separately and preserve Myriad's private introduction.</p>
+<p><strong>Source</strong> 05-session-zero.md — Sections 5 and 6. 06-prologues.md — The last scene: Heartsday eve. <a href="../sessions/session-00-session-zero/">session-00-session-zero.md</a> — Characters and Connections. <a href="../sessions/prologues/">README.md</a> — Myriad's exception.</p>
+<h3 id="pt-02-hope-generation-on-failed-action-rolls-is-ambiguous-across-references">PT-02 — Hope generation on failed action rolls is ambiguous across references<a class="headerlink" href="#pt-02-hope-generation-on-failed-action-rolls-is-ambiguous-across-references" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed during preparation. mechanical impact pending. </p>
+<p>The quick reference explicitly describes gaining Hope on success, while the Session Zero practice procedure grants Hope on any Hope result. The latter will govern this simulation.</p>
+<p><strong>Proposed fix</strong> — Explicitly describe Hope generation for both successful and failed action rolls in the quick reference.</p>
+<p><strong>Source</strong> rules-quick-reference.md — The Core Roll: Duality Dice. 05-session-zero.md — Beat 1, the squall.</p>
+<h3 id="pt-03-practice-group-action-requires-a-pc-leader-despite-an-expert-npc-captain">PT-03 — Practice group action requires a PC leader despite an expert NPC captain<a class="headerlink" href="#pt-03-practice-group-action-requires-a-pc-leader-despite-an-expert-npc-captain" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> session 00 practice resolution.</p>
+<p>All four players independently selected Wenna as the logical leader. The teaching procedure expects a player to make the leader's action roll. I let Wenna direct the maneuver and Myriad perform its mechanical leadership.</p>
+<p><strong>Proposed fix</strong> — Explicitly allow Wenna to direct the maneuver while asking a PC to coordinate execution and make the group action roll.</p>
+<p><strong>Source</strong> 05-session-zero.md — Beat 1, step 4.</p>
+<h3 id="pt-04-practice-teaching-objectives-can-conflict-with-encounter-termination">PT-04 — Practice teaching objectives can conflict with encounter termination<a class="headerlink" href="#pt-04-practice-teaching-objectives-can-conflict-with-encounter-termination" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> session 00 practice resolution.</p>
+<p>The skiff-jackers withdrew at the prescribed casualty threshold before everyone had been hit or a tag team attack was demonstrated. Two PCs evaded their assigned attacks. Preserving the real roll outcomes and surrender condition left several mechanics available for discussion only.</p>
+<p><strong>Proposed fix</strong> — Make actual hits and tag team attacks optional teaching opportunities, with brief hypothetical demonstrations after combat when needed.</p>
+<p><strong>Source</strong> 05-session-zero.md — Beat 2, enemy retreat condition, attacks and tag team rolls.</p>
+<h3 id="pt-05-tiger-restraint-combines-conflicting-progress-instructions">PT-05 — Tiger restraint combines conflicting progress instructions<a class="headerlink" href="#pt-05-tiger-restraint-combines-conflicting-progress-instructions" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> prologues resolution.</p>
+<p>Leo rolled a successful Strength test with Fear. The scene says that each success advances the countdown, then expressly says Fear results cause a setback without progress. I applied the more specific instruction, and Leo incurred injury without advancing the countdown.</p>
+<p><strong>Proposed fix</strong> — Specify that successful Hope results and critical successes advance the restraint countdown. Fear results and failures cause setbacks.</p>
+<p><strong>Source</strong> 06-prologues.md — Mark's prologues, Brawler: the tiger's rite, Scene 2.</p>
+<h3 id="pt-06-dormant-myriad-may-miss-the-voice-that-unlocks-her-second-memory">PT-06 — Dormant Myriad may miss the voice that unlocks her second memory<a class="headerlink" href="#pt-06-dormant-myriad-may-miss-the-voice-that-unlocks-her-second-memory" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 01 resolution.</p>
+<p>The archmage's recognizable statement occurs during the landing, before anyone awakens Myriad. Tim explicitly declared that she remained dormant. The memory trigger was fulfilled when Tavin relayed the recognizable statement after awakening her.</p>
+<p><strong>Proposed fix</strong> — Have the archmage repeat the familiar instruction within Myriad's hearing after her cage is touched, or explicitly establish that her dormant awareness can hear him.</p>
+<p><strong>Source</strong> 07-episode-01-the-long-night.md — Scenes 1–2. 06-prologues.md — Myriad, Blank 2. <a href="../sessions/session-01-the-long-night/">session-01-the-long-night.md</a> — The fall and The study.</p>
+<h3 id="pt-07-limited-disclosure-does-not-control-the-subsequent-public-revelation">PT-07 — Limited disclosure does not control the subsequent public revelation<a class="headerlink" href="#pt-07-limited-disclosure-does-not-control-the-subsequent-public-revelation" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Medium. <strong>Evidence</strong> Observed player decision and run-sheet conflict. subsequent political impact pending. <strong>Stage</strong> episode 06 resolution.</p>
+<p>Every player chose to tell trusted allies first, withholding public disclosure absent imminent danger. The next episode's opening mandates a public Archivists' finding regardless of that choice. This makes the timing and political consequences of the players' disclosure decision less distinct than Episode 6 suggests.</p>
+<p><strong>Proposed fix</strong> — Give Tamsk an explicit independent motivation and timetable for publishing the finding. Preserve different political conditions depending on whether the party publicized the revelation, shared it privately or kept it secret.</p>
+<p><strong>Source</strong> 12-episode-06-the-glass-archive.md — Scene 6, What to do with the truth. 13-episode-07-the-race-for-stormcrown.md — Scene 1, The finding.</p>
+<h3 id="pt-08-tied-heart-gift-preferences-lack-a-resolution-procedure">PT-08 — Tied Heart-gift preferences lack a resolution procedure<a class="headerlink" href="#pt-08-tied-heart-gift-preferences-lack-a-resolution-procedure" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 08 resolution.</p>
+<p>All four players ranked the same two gifts first or second, divided evenly between them. The run sheet directs the party to choose one but supplies no tie-breaking method. I applied a provisional ship-focused tie-break, open to revision before use.</p>
+<p><strong>Proposed fix</strong> — When agreement cannot be reached immediately, permit a further round of discussion or an explicitly agreed rotating tie-breaker. Keep the selection pending until the group resolves it.</p>
+<p><strong>Source</strong> 14-episode-08-vhaerys.md — The Heart-gift. 19-appendix-a-heart-gifts.md — Reward selection.</p>
+<h3 id="pt-09-two-earned-ally-assets-overlap-on-a-single-enemy-group">PT-09 — Two earned ally assets overlap on a single enemy group<a class="headerlink" href="#pt-09-two-earned-ally-assets-overlap-on-a-single-enemy-group" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 09 resolution.</p>
+<p>Morrow's squad standing down removes the only listed Watch minion group. The Archivists' separate combat benefit applies to Watch minions surrendering on the first hit, but no such group remained once Morrow's asset was applied. The public finding still contributed to the broader surrender negotiations.</p>
+<p><strong>Proposed fix</strong> — When both allies are earned, apply the Archivists' benefit to another ordinary Watch defender's willingness to surrender or provide a separate pre-combat defection benefit.</p>
+<p><strong>Source</strong> 15-episode-09-the-warden-s-hall.md — Allies ledger and Scene 5 encounter budget.</p>
+<h3 id="pt-10-dive-and-landed-lamp-operation-leave-the-socketed-shards-custody-unclear">PT-10 — Dive and landed lamp operation leave the socketed shard's custody unclear<a class="headerlink" href="#pt-10-dive-and-landed-lamp-operation-leave-the-socketed-shards-custody-unclear" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 10 resolution.</p>
+<p>All shard bearers intended to retrieve the socketed piece before leaving the ship unless its continued presence was necessary. The dive requires inserting a shard, and the following traversal relies on the ship's lamp sustaining breathable air, but the chapter does not explicitly establish whether removing the shard extinguishes that protection. I permitted removal after landing because the traversal assumes the complete recovered set can reach the vault.</p>
+<p><strong>Proposed fix</strong> — State explicitly whether arriving below the clouds establishes a persistent landed air bubble after the socketed shard is removed, including duration and conditions for relighting the lamp.</p>
+<p><strong>Source</strong> 16-episode-10-the-dive.md — Scenes 2, 3 and 5. 19-appendix-a-heart-gifts.md — Airship upgrades.</p>
+<h3 id="pt-11-veys-failed-persuasion-branch-assumes-he-possesses-enough-fragments-to-perform-his-binding">PT-11 — Vey's failed persuasion branch assumes he possesses enough fragments to perform his binding<a class="headerlink" href="#pt-11-veys-failed-persuasion-branch-assumes-he-possesses-enough-fragments-to-perform-his-binding" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Medium. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 11 resolution.</p>
+<p>Vey held zero shards when Tavin's first persuasion test failed. The run sheet directs a failed persuasion to lead to Vey completing what he started and fighting through the lesser heart. Neither was possible with his actual fragment holdings. I instead let him attempt to seize shards, resolved Leo's successful restraint, and allowed a renewed persuasion attempt after the changed circumstances.</p>
+<p><strong>Proposed fix</strong> — Provide a distinct failed-persuasion branch when Vey possesses fewer than three pieces, specifying whether he attempts theft, bargains, fights conventionally or surrenders when prevented from continuing. Clarify whether he can be persuaded after defeat.</p>
+<p><strong>Source</strong> 17-episode-11-the-vault.md — Scene 4, Turning him. 17-episode-11-the-vault.md — Scene 5, Vey with the lesser heart.</p>
+<h3 id="pt-12-parallel-translation-changes-time-pressure-without-an-explicit-reading-rate-rule">PT-12 — Parallel translation changes time pressure without an explicit reading-rate rule<a class="headerlink" href="#pt-12-parallel-translation-changes-time-pressure-without-an-explicit-reading-rate-rule" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Low. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 11 resolution.</p>
+<p>Players consistently assigned Myriad and Aurel-assisted Tavin to simultaneous translation. The run sheet describes both individual reading actions and one revelation per round. Allowing two readers to reveal consecutive passages accelerated discovery and affected Hesk's exposure.</p>
+<p><strong>Proposed fix</strong> — Specify whether each reading character reveals one inscription per round, or whether the group collectively reveals one. Make any prerequisite ordering and benefit from collaborative translation explicit.</p>
+<p><strong>Source</strong> 17-episode-11-the-vault.md — Scene 3, The walls.</p>
+<h3 id="pt-13-competing-willing-hearts-require-coordination-beyond-the-first-to-sit-rule">PT-13 — Competing willing hearts require coordination beyond the first-to-sit rule<a class="headerlink" href="#pt-13-competing-willing-hearts-require-coordination-beyond-the-first-to-sit-rule" title="Permanent link">&para;</a></h3>
+<p><strong>Severity</strong> Medium. <strong>Evidence</strong> Observed in play. <strong>Stage</strong> episode 12 resolution.</p>
+<p>Two PCs' players independently declared unconditional volunteers, while two other players favored the voluntarily offering NPC Vey. The module's first-to-sit rule does not establish an ordering for simultaneous declarations, and the seven shards remain under separate characters' custody.</p>
+<p><strong>Proposed fix</strong> — When multiple volunteers emerge, give them a brief explicit opportunity to yield or reaffirm precedence. Confirm that the separate shard bearers willingly provide all seven pieces before resolving the chosen occupant's transformation.</p>
+<p><strong>Source</strong> 18-episode-12-the-choice.md — Scenes 1–3, competing volunteers and the willing-heart ritual.</p>
+<h2 id="verification-and-recommended-fix-order">Verification and recommended fix order<a class="headerlink" href="#verification-and-recommended-fix-order" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Address ST-01 and ST-02 first. These can prevent the adventure from reaching the next location or a promised ending.</li>
+<li>Implement the fragment ledger and loss/outcome transitions in ST-03–ST-09 and PT-11. This includes Vey's possession at each stage, a distinct no-piece confrontation, independent rescue rewards, complete Archive fallback and ship functionality.</li>
+<li>Correct the continuity issues in PT-06, PT-07, PT-09 and PT-10, then clarify the prologue rules and the last choice. The main table completed by applying temporary rulings at these points.</li>
+<li>Add the remaining GM guidance and check the queued corrections against both original module review files. Preserve confirmed canon and refresh the derived chapters and PDF after editing the source notes.</li>
+</ol>
+<h3 id="local-mechanical-cross-check">Local mechanical cross-check<a class="headerlink" href="#local-mechanical-cross-check" title="Permanent link">&para;</a></h3>
+<p>The repository contains SRD data used by the companion application. I checked all 66 numbered Appendix B rows against its adversary data: every listed stat-block name exists, the declared roles and explicitly stated tiers match, and all numeric point costs agree with the listed counts and roles. The 15 numbered combat tables have matching row sums and printed subtotals (Episode 12's optional fight has no numeric budget). The source rules confirm PT-02: a failed roll with Hope still grants Hope. The listed lower-tier adversaries in later episodes are intentional mixed-tier opponents. The primary GM simulation used compressed combat and provisional stats rather than the full SRD adversary blocks. The reference cross-check cannot verify tactical balance, actual damage severity, all class features or pacing against real players.</p>
+<p>The issue register contains <strong>13 primary-table findings and 11 stress-test findings</strong>, with no campaign or module content edited. Some issues reproduce earlier textual-review findings under play conditions. ST-09 and ST-10 are source observations from the alternate-route test. They should be addressed as written adventure contingencies. The earlier reviews retain independent lore/map/PDF findings that this playthrough did not necessarily encounter.</p>
+<h2 id="fixes-applied-2026-12-21">Fixes applied (2026-12-21)<a class="headerlink" href="#fixes-applied-2026-12-21" title="Permanent link">&para;</a></h2>
+<p>All findings were addressed in the source run sheets, and the module chapters were refreshed.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Where</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ST-01</td>
+<td>Session 4, scene 5</td>
+<td>Two piece-free ways through the sealed door: Myriad's Maker release, or Harl's charge (which wakes the Widow early)</td>
+</tr>
+<tr>
+<td>ST-02, ST-04</td>
+<td>Session 11, scene 6; session 12</td>
+<td>Scene 6 split into three ledger states; a 4-round unbinding scene to pull pieces from Vey's knot, with costs; session 12 offers only the endings the ledger allows</td>
+</tr>
+<tr>
+<td>ST-03</td>
+<td>Session 6</td>
+<td>Count includes piece 5; "The silent lens" sets triggers for card 5, the defense, Leo and the proof</td>
+</tr>
+<tr>
+<td>ST-05</td>
+<td>Session 10, scene 2</td>
+<td>What "broken" means, a repair countdown, and two hard ways up</td>
+</tr>
+<tr>
+<td>ST-06</td>
+<td>Sessions 2 and 4; campaign</td>
+<td>Retreat outcomes with a named rival taking the piece; rescue credit kept; a piece ledger rule</td>
+</tr>
+<tr>
+<td>ST-07</td>
+<td>Session 3</td>
+<td>Light depends on the Lamp-eater, the gift on holding piece 3; the Compact and Ninebolt either way</td>
+</tr>
+<tr>
+<td>ST-08</td>
+<td>Session 5</td>
+<td>"With empty hands" dinner terms (the <em>Lark</em> and Myriad), earlier sellers honored, refugee quota, Sev's target</td>
+</tr>
+<tr>
+<td>ST-09</td>
+<td>Campaign; sessions 9, 11, 12</td>
+<td>More pieces lift more of Highspire (five saves the Lowtiers); "when the deep light burns white" holds Vey until session 9; piece 7 stays under its dome</td>
+</tr>
+<tr>
+<td>ST-10</td>
+<td>Session 8, If the party loses</td>
+<td>The Watch takes the piece, not the binding; Vhaerys survives bound, the storm falters, she can be freed later</td>
+</tr>
+<tr>
+<td>ST-11</td>
+<td>Session 12, If Vey's plan wins</td>
+<td>No trial or shrine homecoming; evacuation capacity; climbing Highspire's roots if grounded</td>
+</tr>
+<tr>
+<td>PT-01</td>
+<td>Session Zero; prologues README</td>
+<td>Prologues meet at the moment the heart breaks; Myriad's place kept private</td>
+</tr>
+<tr>
+<td>PT-02</td>
+<td>Rules quick reference</td>
+<td>Hope gained on any Hope result</td>
+</tr>
+<tr>
+<td>PT-03</td>
+<td>Session Zero, beat 1</td>
+<td>Wenna can call the maneuver; a PC rolls</td>
+</tr>
+<tr>
+<td>PT-04</td>
+<td>Session Zero, beat 2</td>
+<td>Hits and tag team are optional; demonstrate afterwards</td>
+</tr>
+<tr>
+<td>PT-05</td>
+<td>Leo's prologue</td>
+<td>Success with Fear advances the countdown but Leo takes the hit</td>
+</tr>
+<tr>
+<td>PT-06</td>
+<td>Session 1, the study</td>
+<td>The archmage repeats his line at the cage if Myriad was dormant</td>
+</tr>
+<tr>
+<td>PT-07</td>
+<td>Sessions 6 and 7</td>
+<td>Tamsk's own timetable; the finding lands differently by the party's choice</td>
+</tr>
+<tr>
+<td>PT-08</td>
+<td>Campaign, Heart-gifts</td>
+<td>Tie-break rule</td>
+</tr>
+<tr>
+<td>PT-09</td>
+<td>Session 9, allies ledger</td>
+<td>Archivists' asset falls on a marine if Morrow removed the minions</td>
+</tr>
+<tr>
+<td>PT-10</td>
+<td>Session 10, scene 5</td>
+<td>The landed air bubble lasts a day without a piece</td>
+</tr>
+<tr>
+<td>PT-11</td>
+<td>Session 11, Turning him</td>
+<td>Fewer-than-three failure branch; he can be turned again once held</td>
+</tr>
+<tr>
+<td>PT-12</td>
+<td>Session 11, scene 3</td>
+<td>One inscription per reader per round, in order</td>
+</tr>
+<tr>
+<td>PT-13</td>
+<td>Session 12, scene 1</td>
+<td>Yield-or-insist beat for competing volunteers; pieces handed over willingly</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "search.highlight", "content.tables"], "search": "../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.88dd0f4e.min.js"></script>
+      
+    
+  </body>
+</html>
